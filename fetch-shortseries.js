@@ -7,10 +7,14 @@ const cheerio = require('cheerio');
 const BASE_URL = 'https://rongyok.com';
 const UA = 'Mozilla/5.0 (Linux; Android 13; SM-S918B) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Mobile Safari/537.36';
 
-const OUTPUT_FILE = path.join(__dirname, 'shortseries.m3u');
+const OUTPUT_M3U = path.join(__dirname, 'shortseries.m3u');
+const OUTPUT_W3U = path.join(__dirname, 'shortseries.w3u');
+const SERIES_DIR = path.join(__dirname, 'shortseries'); // โฟลเดอร์เก็บ JSON ต่อเรื่อง
 const LAST_RUN_FILE = path.join(__dirname, '.last_run_shortseries');
-const MAX_SERIES = 50; // ✅ ดึงแค่ 50 เรื่อง
-const MAX_PAGES = 10;  // เผื่อหน้าไว้พอสำหรับ 50 เรื่อง
+const RAW_BASE = 'https://raw.githubusercontent.com/Thep36572/Shortseries/refs/heads/main';
+
+const MAX_SERIES = 50;
+const MAX_PAGES = 10;
 
 // ===== Cookie Jar =====
 let cookieJar = '';
@@ -133,7 +137,7 @@ async function fetchMeta(slug) {
   const episodes = (seriesData.episodes || []).map(ep => ({
     ep: String(ep.episode_number),
     id: String(ep.id),
-    title: 'ตอนที่ ' + ep.episode_number
+    title: 'EP' + ep.episode_number
   }));
 
   let poster = seriesData.poster_url || seriesData.jpg_url || '';
@@ -151,6 +155,15 @@ async function fetchStream(slug, ep) {
     return { url: data.video_url, referer: pageUrl };
   }
   return null;
+}
+
+// ===== Helpers =====
+function safeFileName(name) {
+  return name
+    .replace(/[\\/:*?"<>|]/g, '_')
+    .replace(/\s+/g, '_')
+    .replace(/_+/g, '_')
+    .slice(0, 80);
 }
 
 // ===== Main =====
@@ -181,7 +194,11 @@ async function main() {
   const limited = allSeries.slice(0, MAX_SERIES);
   console.log(`\nพบซีรีส์ทั้งหมด ${limited.length} เรื่อง (จำกัด ${MAX_SERIES})`);
 
-  const lines = ['#EXTM3U'];
+  // เตรียมโฟลเดอร์
+  if (!fs.existsSync(SERIES_DIR)) fs.mkdirSync(SERIES_DIR, { recursive: true });
+
+  const m3uLines = ['#EXTM3U'];
+  const seriesData = [];
   let streamCount = 0;
 
   for (let i = 0; i < limited.length; i++) {
@@ -193,25 +210,83 @@ async function main() {
     }
 
     console.log(`ดึง ${s.name} (${meta.total} ตอน)...`);
+    const collectedEps = [];
 
     for (const ep of meta.episodes) {
       const stream = await fetchStream(s.slug, ep.ep);
       if (stream) {
-        const epName = `${meta.name} - ${ep.title}`;
-        lines.push(`#EXTINF:-1 tvg-name="${epName}" tvg-logo="${meta.poster}" group-title="${s.category}",${epName}`);
-        lines.push(stream.url);
+        // M3U: รูปแบบเดียวกับตัวอย่าง
+        m3uLines.push(`#EXTINF:-1 tvg-logo="${meta.poster}" group-title="${meta.name}",${ep.title}`);
+        m3uLines.push(`#EXTVLCOPT:http-referer=${BASE_URL}/`);
+        m3uLines.push(stream.url);
+        m3uLines.push('');
+
+        collectedEps.push({ title: ep.title, url: stream.url });
         streamCount++;
       } else {
         console.log(`  ข้าม ${ep.title} (ไม่พบวิดีโอ)`);
       }
       await new Promise(r => setTimeout(r, 200));
     }
+
+    if (collectedEps.length) {
+      seriesData.push({
+        name: meta.name,
+        poster: meta.poster,
+        category: s.category,
+        slug: s.slug,
+        episodes: collectedEps
+      });
+    }
   }
 
-  fs.writeFileSync(OUTPUT_FILE, lines.join('\n') + '\n', 'utf8');
+  // ===== เขียน M3U =====
+  fs.writeFileSync(OUTPUT_M3U, m3uLines.join('\n') + '\n', 'utf8');
+
+  // ===== เขียนไฟล์ JSON ต่อเรื่อง (shortseries/<slug>.json) =====
+  for (const s of seriesData) {
+    const fileName = safeFileName(s.slug) + '.json';
+    const filePath = path.join(SERIES_DIR, fileName);
+    const seriesJson = {
+      name: s.name,
+      author: '@Thep36572',
+      image: s.poster,
+      url: `${RAW_BASE}/shortseries/${encodeURIComponent(fileName)}`,
+      groups: s.episodes.map(ep => ({
+        name: ep.title,
+        image: s.poster,
+        url: ep.url,
+        import: false
+      }))
+    };
+    fs.writeFileSync(filePath, JSON.stringify(seriesJson, null, 2), 'utf8');
+  }
+
+  // ===== เขียน W3U root (shortseries.w3u) =====
+  const w3uRoot = {
+    name: 'Shortseries RongYok',
+    author: '@Thep36572',
+    image: seriesData[0] ? seriesData[0].poster : '',
+    url: `${RAW_BASE}/shortseries.w3u`,
+    groups: seriesData.map(s => {
+      const fileName = safeFileName(s.slug) + '.json';
+      return {
+        name: s.name,
+        image: s.poster,
+        url: `${RAW_BASE}/shortseries/${encodeURIComponent(fileName)}`,
+        import: false
+      };
+    })
+  };
+  fs.writeFileSync(OUTPUT_W3U, JSON.stringify(w3uRoot, null, 2), 'utf8');
+
+  // ===== บันทึกวันที่รัน =====
   fs.writeFileSync(LAST_RUN_FILE, currentWeek, 'utf8');
 
-  console.log(`\nบันทึก ${streamCount} ตอนจาก ${limited.length} เรื่อง ลง ${OUTPUT_FILE}`);
+  console.log(`\nบันทึก ${streamCount} ตอนจาก ${seriesData.length} เรื่อง`);
+  console.log(`- M3U: ${OUTPUT_M3U}`);
+  console.log(`- W3U root: ${OUTPUT_W3U}`);
+  console.log(`- JSON ต่อเรื่อง: ${SERIES_DIR}/ (${seriesData.length} ไฟล์)`);
   console.log(`บันทึกสัปดาห์ที่รัน: ${currentWeek}`);
 }
 
