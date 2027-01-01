@@ -1,0 +1,308 @@
+{
+  "name": "Shortseries RongYok",
+  "author": "@Thep36572",
+  "image": "https://rongyok.com/images/poster/ภารกิจของเด็กเทพ-พากย์ไทย-2026-98384137.webp",
+  "url": "https://raw.githubusercontent.com/Thep36572/Shortseries/refs/heads/main/shortseries.w3u",
+  "groups": [
+    {
+      "name": "ภารกิจของเด็กเทพ พากย์ไทย",
+      "image": "https://rongyok.com/images/poster/ภารกิจของเด็กเทพ-พากย์ไทย-2026-98384137.webp",
+      "url": "https://raw.githubusercontent.com/Thep36572/Shortseries/refs/heads/main/shortseries/100775166.json",
+      "import": false
+    },
+    {
+      "name": "XXLลูกศรแห่งการล้างแค้นของซินเดอเรลล่า พากย์ไทย",
+      "image": "https://rongyok.com/images/poster/XXLลูกศรแห่งการล้างแค้นของซินเดอเรลล่า-พากย์ไทย-2026-1fe8e590.webp",
+      "url": "https://raw.githubusercontent.com/Thep36572/Shortseries/refs/heads/main/shortseries/100498425.json",
+      "import": false
+    },
+    {
+      "name": "ลูกเขยร้อยอสูรก้มศีรษะ พากย์ไทย",
+      "image": "https://rongyok.com/images/poster/ลูกเขยร้อยอสูรก้มศีรษะ-พากย์ไทย-2026-6e089965.webp",
+      "url": "https://raw.githubusercontent.com/Thep36572/Shortseries/refs/heads/main/shortseries/100356581.json",
+      "import": false
+    },
+    {
+      "name": "ถึงเวลาทิ้งครอบครัว พากย์ไทย",
+      "image": "https://rongyok.com/images/poster/ถึงเวลาทิ้งครอบครัว-พากย์ไทย-2026-e55e1281.webp",
+      "url": "https://raw.githubusercontent.com/Thep36572/Shortseries/refs/heads/main/shortseries/100626008.json",
+      "import": false
+    },
+    {
+      "name": "ทายาทหมาป่าตัดรักลวง พากย์ไทย",
+      "image": "https://rongyok.com/images/poster/ทายาทหมาป่าตัดรักลวง-พากย์ไทย-2026-8b6d4247.webp",
+      "url": "https://raw.githubusercontent.com/Thep36572/Shortseries/refs/heads/main/shortseries/100041290.json",
+      "import": false
+    },
+    {
+      "name": "บททดสอบของพ่อเปลี่ยนคนรักเป็นฆาตกร พากย์ไทย",
+      "image": "https://rongyok.com/images/poster/บททดสอบของพ่อเปลี่ยนคนรักเป็นฆาตกร-พากย์ไทย-2026-1c8da163.webp",
+      "url": "https://raw.githubusercontent.com/Thep36572/Shortseries/refs/heads/main/shortseries/100805684.json",
+      "import": false
+    },
+    {
+      "name": "ทายาทมาเฟียอ่านใจคนได้ พากย์ไทย",
+      "image": "https://rongyok.com/images/poster/ทายาทมาเฟียอ่านใจคนได้-พากย์ไทย-2026-7c3ad0dd.webp",
+      "url": "https://raw.githubusercontent.com/Thep36572/Shortseries/refs/heads/main/shortseries/100141917.json",
+      "import": false
+    },
+    {
+      "name": "การจุติของเด็กสลัม พากย์ไทย",
+      "image": "https://rongyok.com/images/poster/การจุติของเด็กสลัม-พากย์ไทย-2026-ac878796.webp",
+      "url": "https://raw.githubusercontent.com/Thep36572/Shortseries/refs/heads/main/shortseries/100149322.json",
+      "import": false
+    },
+    {
+      "name": "บอดี้การ์ดหมาป่าอมตะ พากย์ไทย",
+      "image": "https://rongyok.com/images/poster/บอดี้การ์ดหมาป่าอมตะ-พากย์ไทย-2026-8b971864.webp",
+      "url": "https://raw.githubusercontent.com/Thep36572/Shortseries/refs/heads/main/shortseries/100548098.json",
+      "import": false
+    },
+    {
+      "name": "ของขวัญวันเกิดมรณะ พากย์ไทย",
+      "image": "https://rongyok.com/images/poster/ของขวัญวันเกิดมรณะ-พากย์ไทย-2026-bed97506.webp",
+      "url": "https://raw.githubusercontent.com/Thep36572/Shortseries/refs/heads/main/shortseries/100108374.json",
+      "import": false
+    },
+    {
+      "name": "ริบสมบัติลูกทรยศ พากย์ไทย",
+      "image": "https://rongyok.com/images/poster/ริบสมบัติลูกทรยศ-พากย์ไทย-2026-5dbe28f2.webp",
+      "url": "https://raw.githubusercontent.com/Thep36572/Shortseries/refs/heads/main/shortseries/100702474.json",
+      "import": false
+    },
+    {
+      "name": "ตำแหน่งสามีผมขอลา พากย์ไทย",
+      "image": "https://rongyok.com/images/poster/ตำแหน่งสามีผมขอลา-พากย์ไทย-2026-6a8ca199.webp",
+      "url": "https://raw.githubusercontent.com/Thep36572/Shortseries/refs/heads/main/shortseries/100804925.json",
+      "import": false
+    },
+    {
+      "name": "หนุ่มเลี้ยงลาสู่ราชามังกร พากย์ไทย",
+      "image": "https://rongyok.com/images/poster/หนุ่มเลี้ยงลาสู่ราชามังกร-พากย์ไทย-2026-69851965.webp",
+      "url": "https://raw.githubusercontent.com/Thep36572/Shortseries/refs/heads/main/shortseries/100899778.json",
+      "import": false
+    },
+    {
+      "name": "อุ้มรักสยบใจมาเฟีย พากย์ไทย",
+      "image": "https://rongyok.com/images/poster/อุ้มรักสยบใจมาเฟีย-พากย์ไทย-2026-81df128a.webp",
+      "url": "https://raw.githubusercontent.com/Thep36572/Shortseries/refs/heads/main/shortseries/100811677.json",
+      "import": false
+    },
+    {
+      "name": "หักหลังผิดคนคืนคริสต์มาสนี้มีหนาว พากย์ไทย",
+      "image": "https://rongyok.com/images/poster/หักหลังผิดคนคืนคริสต์มาสนี้มีหนาว-พากย์ไทย-2026-f96aae8d.webp",
+      "url": "https://raw.githubusercontent.com/Thep36572/Shortseries/refs/heads/main/shortseries/100595524.json",
+      "import": false
+    },
+    {
+      "name": "ยั่วหัวใจแฝดศัตรู พากย์ไทย",
+      "image": "https://rongyok.com/images/poster/ยั่วหัวใจแฝดศัตรู-พากย์ไทย-2026-9b0b6c2f.webp",
+      "url": "https://raw.githubusercontent.com/Thep36572/Shortseries/refs/heads/main/shortseries/100236241.json",
+      "import": false
+    },
+    {
+      "name": "เมื่อรักหมดเวลา พากย์ไทย",
+      "image": "https://rongyok.com/images/poster/เมื่อรักหมดเวลา-พากย์ไทย-2026-7174c188.webp",
+      "url": "https://raw.githubusercontent.com/Thep36572/Shortseries/refs/heads/main/shortseries/100452717.json",
+      "import": false
+    },
+    {
+      "name": "บริษัทนี้เมียคุม พากย์ไทย",
+      "image": "https://rongyok.com/images/poster/บริษัทนี้เมียคุม-พากย์ไทย-2026-b653bab1.webp",
+      "url": "https://raw.githubusercontent.com/Thep36572/Shortseries/refs/heads/main/shortseries/100791296.json",
+      "import": false
+    },
+    {
+      "name": "เปิดร้านอาหารในโลกผี2 พากย์ไทย",
+      "image": "https://rongyok.com/images/poster/เปิดร้านอาหารในโลกผี2-พากย์ไทย-2026-60d0ba39.webp",
+      "url": "https://raw.githubusercontent.com/Thep36572/Shortseries/refs/heads/main/shortseries/100569945.json",
+      "import": false
+    },
+    {
+      "name": "เปิดร้านอาหารในโลกผี1 พากย์ไทย",
+      "image": "https://rongyok.com/images/poster/เปิดร้านอาหารในโลกผี1-พากย์ไทย-2026-ba96ef81.webp",
+      "url": "https://raw.githubusercontent.com/Thep36572/Shortseries/refs/heads/main/shortseries/100403069.json",
+      "import": false
+    },
+    {
+      "name": "หมักสุราจนได้เป็นราชครู3 พากย์ไทย",
+      "image": "https://rongyok.com/images/poster/หมักสุราจนได้เป็นราชครู3-พากย์ไทย-2026-3f7a6ad6.webp",
+      "url": "https://raw.githubusercontent.com/Thep36572/Shortseries/refs/heads/main/shortseries/100087186.json",
+      "import": false
+    },
+    {
+      "name": "หมักสุราจนได้เป็นราชครู2 พากย์ไทย",
+      "image": "https://rongyok.com/images/poster/หมักสุราจนได้เป็นราชครู2-พากย์ไทย-2026-f6e9af6d.webp",
+      "url": "https://raw.githubusercontent.com/Thep36572/Shortseries/refs/heads/main/shortseries/100560728.json",
+      "import": false
+    },
+    {
+      "name": "หมักสุราจนได้เป็นราชครู1 พากย์ไทย",
+      "image": "https://rongyok.com/images/poster/หมักสุราจนได้เป็นราชครู1-พากย์ไทย-2026-2297f66e.webp",
+      "url": "https://raw.githubusercontent.com/Thep36572/Shortseries/refs/heads/main/shortseries/100853966.json",
+      "import": false
+    },
+    {
+      "name": "พลังสุดเพี้ยนกู้โลก1 พากย์ไทย",
+      "image": "https://rongyok.com/images/poster/พลังสุดเพี้ยนกู้โลก1-พากย์ไทย-2026-7d6fbee3.webp",
+      "url": "https://raw.githubusercontent.com/Thep36572/Shortseries/refs/heads/main/shortseries/100936783.json",
+      "import": false
+    },
+    {
+      "name": "ซ่อนลูกแฝดจากราชาเงา พากย์ไทย",
+      "image": "https://rongyok.com/images/poster/6b34842ac03989.27740780.webp",
+      "url": "https://raw.githubusercontent.com/Thep36572/Shortseries/refs/heads/main/shortseries/100582323.json",
+      "import": false
+    },
+    {
+      "name": "เลี้ยงอาณาจักรจิ๋วจนเป็นเศรษฐี พากย์ไทย",
+      "image": "https://rongyok.com/images/poster/เลี้ยงอาณาจักรจิ๋วจนเป็นเศรษฐี-พากย์ไทย-2026-33b0acfe.webp",
+      "url": "https://raw.githubusercontent.com/Thep36572/Shortseries/refs/heads/main/shortseries/100096539.json",
+      "import": false
+    },
+    {
+      "name": "สาวที่โดนดูถูกปลุกพลังระดับSSS พากย์ไทย",
+      "image": "https://rongyok.com/images/poster/สาวที่โดนดูถูกปลุกพลังระดับSSS-พากย์ไทย-2026-5d2c2673.webp",
+      "url": "https://raw.githubusercontent.com/Thep36572/Shortseries/refs/heads/main/shortseries/100130533.json",
+      "import": false
+    },
+    {
+      "name": "ลูกเสือนำโชคมาหาพ่อแล้ว พากย์ไทย",
+      "image": "https://rongyok.com/images/poster/โฮก!ลูกเสือนำโชคมาหาพ่อแล้ว-พากย์ไทย-2026-086cf079.webp",
+      "url": "https://raw.githubusercontent.com/Thep36572/Shortseries/refs/heads/main/shortseries/100715985.json",
+      "import": false
+    },
+    {
+      "name": "ราชินีเงา พากย์ไทย",
+      "image": "https://rongyok.com/images/poster/ราชินีเงา-พากย์ไทย-2026-1d7cf6c7.webp",
+      "url": "https://raw.githubusercontent.com/Thep36572/Shortseries/refs/heads/main/shortseries/100622324.json",
+      "import": false
+    },
+    {
+      "name": "เกิดใหม่พร้อมระบบเทพ พากย์ไทย",
+      "image": "https://rongyok.com/images/poster/เกิดใหม่พร้อมระบบเทพ-พากย์ไทย-2026-18ee87cc.webp",
+      "url": "https://raw.githubusercontent.com/Thep36572/Shortseries/refs/heads/main/shortseries/100769732.json",
+      "import": false
+    },
+    {
+      "name": "วาสนาพารัก พากย์ไทย",
+      "image": "https://rongyok.com/images/poster/วาสนาพารัก-พากย์ไทย-2026-df6f97ca.webp",
+      "url": "https://raw.githubusercontent.com/Thep36572/Shortseries/refs/heads/main/shortseries/100523288.json",
+      "import": false
+    },
+    {
+      "name": "แค้นรักคนเคยปั้น พากย์ไทย",
+      "image": "https://rongyok.com/images/poster/แค้นรักคนเคยปั้น-พากย์ไทย-2026-a038f099.webp",
+      "url": "https://raw.githubusercontent.com/Thep36572/Shortseries/refs/heads/main/shortseries/100578961.json",
+      "import": false
+    },
+    {
+      "name": "สามีกลับใจพลิกชะตา พากย์ไทย",
+      "image": "https://rongyok.com/images/poster/สามีกลับใจพลิกชะตา-พากย์ไทย-2026-29667260.webp",
+      "url": "https://raw.githubusercontent.com/Thep36572/Shortseries/refs/heads/main/shortseries/100026991.json",
+      "import": false
+    },
+    {
+      "name": "ปลุกโทสะเทพสงคราม พากย์ไทย",
+      "image": "https://rongyok.com/images/poster/ปลุกโทสะเทพสงคราม-พากย์ไทย-2026-cba0e5cb.webp",
+      "url": "https://raw.githubusercontent.com/Thep36572/Shortseries/refs/heads/main/shortseries/100075439.json",
+      "import": false
+    },
+    {
+      "name": "ความลับฝาแฝดใบ้ของราชามังกร พากย์ไทย",
+      "image": "https://rongyok.com/images/poster/ความลับฝาแฝดใบ้ของราชามังกร-พากย์ไทย-2026-a96a8e97.webp",
+      "url": "https://raw.githubusercontent.com/Thep36572/Shortseries/refs/heads/main/shortseries/100822413.json",
+      "import": false
+    },
+    {
+      "name": "แต่งกับขอทานได้ราชินี พากย์ไทย",
+      "image": "https://rongyok.com/images/poster/แต่งกับขอทานได้ราชินี-พากย์ไทย-2026-c4f0ec41.webp",
+      "url": "https://raw.githubusercontent.com/Thep36572/Shortseries/refs/heads/main/shortseries/100922136.json",
+      "import": false
+    },
+    {
+      "name": "อย่าขยับดูฉันเอาคืน พากย์ไทย",
+      "image": "https://rongyok.com/images/poster/อย่าขยับดูฉันเอาคืน-พากย์ไทย-2026-070064f8.webp",
+      "url": "https://raw.githubusercontent.com/Thep36572/Shortseries/refs/heads/main/shortseries/100909778.json",
+      "import": false
+    },
+    {
+      "name": "บุปผาเยียวยาหัวใจ พากย์ไทย",
+      "image": "https://rongyok.com/images/poster/บุปผาเยียวยาหัวใจ-พากย์ไทย-2026-d6183fb7.webp",
+      "url": "https://raw.githubusercontent.com/Thep36572/Shortseries/refs/heads/main/shortseries/100022338.json",
+      "import": false
+    },
+    {
+      "name": "เจ้าสาวในม่านควัน พากย์ไทย",
+      "image": "https://rongyok.com/images/poster/เจ้าสาวในม่านควัน-พากย์ไทย-2026-97ce82e6.webp",
+      "url": "https://raw.githubusercontent.com/Thep36572/Shortseries/refs/heads/main/shortseries/100738410.json",
+      "import": false
+    },
+    {
+      "name": "เกิดใหม่ทั้งทีขออยู่ทีมคู่แข่งเขา พากย์ไทย",
+      "image": "https://rongyok.com/images/poster/เกิดใหม่ทั้งทีขออยู่ทีมคู่แข่งเขา-พากย์ไทย-2026-fe247213.webp",
+      "url": "https://raw.githubusercontent.com/Thep36572/Shortseries/refs/heads/main/shortseries/100590927.json",
+      "import": false
+    },
+    {
+      "name": "พอกันทีกับการยอมทุกอย่าง พากย์ไทย",
+      "image": "https://rongyok.com/images/poster/พอกันทีกับการยอมทุกอย่าง-พากย์ไทย-2026-c97e185a.webp",
+      "url": "https://raw.githubusercontent.com/Thep36572/Shortseries/refs/heads/main/shortseries/100020785.json",
+      "import": false
+    },
+    {
+      "name": "แหวนลึกลับพลิกโลกวันสิ้นโลก พากย์ไทย",
+      "image": "https://rongyok.com/images/poster/แหวนลึกลับพลิกโลกวันสิ้นโลก-พากย์ไทย-2026-3bd0abbf.webp",
+      "url": "https://raw.githubusercontent.com/Thep36572/Shortseries/refs/heads/main/shortseries/100121448.json",
+      "import": false
+    },
+    {
+      "name": "เมียที่ถูกเหยียดหยามของMVPคือบอสคนใหม่ พากย์ไทย",
+      "image": "https://rongyok.com/images/poster/เมียที่ถูกเหยียดหยามของMVPคือบอสคนใหม่-พากย์ไทย-2026-a53a5ab8.webp",
+      "url": "https://raw.githubusercontent.com/Thep36572/Shortseries/refs/heads/main/shortseries/100954383.json",
+      "import": false
+    },
+    {
+      "name": "ชายเร่ร่อนคนนั้นบัญชามังกรได้ พากย์ไทย",
+      "image": "https://rongyok.com/images/poster/ชายเร่ร่อนคนนั้นบัญชามังกรได้-พากย์ไทย-2026-87e1e887.webp",
+      "url": "https://raw.githubusercontent.com/Thep36572/Shortseries/refs/heads/main/shortseries/100282975.json",
+      "import": false
+    },
+    {
+      "name": "ลูกสาวลับๆเลือกเขาก่อนใคร พากย์ไทย",
+      "image": "https://rongyok.com/images/poster/ลูกสาวลับๆเลือกเขาก่อนใคร-พากย์ไทย-2026-1eeb5b0c.webp",
+      "url": "https://raw.githubusercontent.com/Thep36572/Shortseries/refs/heads/main/shortseries/100624836.json",
+      "import": false
+    },
+    {
+      "name": "หนุ่มฮอตที่จีบคือน้าฉัน พากย์ไทย",
+      "image": "https://rongyok.com/images/poster/หนุ่มฮอตที่จีบคือน้าฉัน-พากย์ไทย-2026-ac0b7307.webp",
+      "url": "https://raw.githubusercontent.com/Thep36572/Shortseries/refs/heads/main/shortseries/100129244.json",
+      "import": false
+    },
+    {
+      "name": "เซียนไพ่สะใภ้บ้านนา พากย์ไทย",
+      "image": "https://rongyok.com/images/poster/เซียนไพ่สะใภ้บ้านนา-พากย์ไทย-2026-4981afab.webp",
+      "url": "https://raw.githubusercontent.com/Thep36572/Shortseries/refs/heads/main/shortseries/100465710.json",
+      "import": false
+    },
+    {
+      "name": "เกาะร้างไม่ร้างรัก พากย์ไทย",
+      "image": "https://rongyok.com/images/poster/เกาะร้างไม่ร้างรัก-พากย์ไทย-2026-ecc3bb21.webp",
+      "url": "https://raw.githubusercontent.com/Thep36572/Shortseries/refs/heads/main/shortseries/100101321.json",
+      "import": false
+    },
+    {
+      "name": "เดิมพันรักเจ้าสาวมาเฟีย พากย์ไทย",
+      "image": "https://rongyok.com/images/poster/เดิมพันรักเจ้าสาวมาเฟีย-พากย์ไทย-2026-59194295.webp",
+      "url": "https://raw.githubusercontent.com/Thep36572/Shortseries/refs/heads/main/shortseries/100096999.json",
+      "import": false
+    },
+    {
+      "name": "มือพิฆาตฟาดไม่ยั้ง พากย์ไทย",
+      "image": "https://rongyok.com/images/poster/มือพิฆาตฟาดไม่ยั้ง-พากย์ไทย-2026-cafc2830.webp",
+      "url": "https://raw.githubusercontent.com/Thep36572/Shortseries/refs/heads/main/shortseries/100822911.json",
+      "import": false
+    }
+  ]
+}

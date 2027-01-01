@@ -1,0 +1,884 @@
+{
+  "name": "วาสนาพารัก พากย์ไทย",
+  "author": "@Thep36572",
+  "image": "https://rongyok.com/images/poster/วาสนาพารัก-พากย์ไทย-2026-df6f97ca.webp",
+  "url": "https://raw.githubusercontent.com/Thep36572/Shortseries/refs/heads/main/shortseries/100523288.json",
+  "groups": [
+    {
+      "name": "EP1",
+      "image": "https://rongyok.com/images/poster/วาสนาพารัก-พากย์ไทย-2026-df6f97ca.webp",
+      "url": "https://cdn.discordapp.com/attachments/1587765368913535057/1587765411271675965/ep01.mp4?ex=6b38c445&is=6b3772c5&hm=025f6caa4f059e5789bd0ea8ab892cd765649a632a17bfc86794b10ac5c699cb&",
+      "import": false
+    },
+    {
+      "name": "EP2",
+      "image": "https://rongyok.com/images/poster/วาสนาพารัก-พากย์ไทย-2026-df6f97ca.webp",
+      "url": "https://cdn.discordapp.com/attachments/1587765368913535057/1587765412446212277/ep02.mp4?ex=6b38c445&is=6b3772c5&hm=e3245491621e43aa539e10a56d041d766e08cfb1f7d1e2978cfbda7a38cf4c2d&",
+      "import": false
+    },
+    {
+      "name": "EP3",
+      "image": "https://rongyok.com/images/poster/วาสนาพารัก-พากย์ไทย-2026-df6f97ca.webp",
+      "url": "https://cdn.discordapp.com/attachments/1587765368913535057/1587765413242998855/ep03.mp4?ex=6b38c445&is=6b3772c5&hm=b72380944d9b8d3a3eff9fe272c384f9e264f3641f15246ca0ad616f632de8ea&",
+      "import": false
+    },
+    {
+      "name": "EP4",
+      "image": "https://rongyok.com/images/poster/วาสนาพารัก-พากย์ไทย-2026-df6f97ca.webp",
+      "url": "https://cdn.discordapp.com/attachments/1587765368913535057/1587765414195232798/ep04.mp4?ex=6b38c445&is=6b3772c5&hm=c04010bca1cf45b8503112f725c1840a0c51b05740748963b1a58152c55f91a7&",
+      "import": false
+    },
+    {
+      "name": "EP5",
+      "image": "https://rongyok.com/images/poster/วาสนาพารัก-พากย์ไทย-2026-df6f97ca.webp",
+      "url": "https://cdn.discordapp.com/attachments/1587765368913535057/1587765415306592267/ep05.mp4?ex=6b38c446&is=6b3772c6&hm=2aef3c716db7dcb0d15b1b7ef2f9a68c854b7940a694383a65ecbededd543221&",
+      "import": false
+    },
+    {
+      "name": "EP6",
+      "image": "https://rongyok.com/images/poster/วาสนาพารัก-พากย์ไทย-2026-df6f97ca.webp",
+      "url": "https://cdn.discordapp.com/attachments/1587765368913535057/1587765416288190464/ep06.mp4?ex=6b38c446&is=6b3772c6&hm=12814ba009a0c718b1d89e0cbe832128a46da122bedc3f6cca3d98c30bd1b5ad&",
+      "import": false
+    },
+    {
+      "name": "EP7",
+      "image": "https://rongyok.com/images/poster/วาสนาพารัก-พากย์ไทย-2026-df6f97ca.webp",
+      "url": "https://cdn.discordapp.com/attachments/1587765368913535057/1587765417269792804/ep07.mp4?ex=6b38c446&is=6b3772c6&hm=aeba671e61166494d4b3984c1bec12afea1d6d0906e8d28ace856d2edc435450&",
+      "import": false
+    },
+    {
+      "name": "EP8",
+      "image": "https://rongyok.com/images/poster/วาสนาพารัก-พากย์ไทย-2026-df6f97ca.webp",
+      "url": "https://cdn.discordapp.com/attachments/1587765368913535057/1587765418494525643/ep08.mp4?ex=6b38c447&is=6b3772c7&hm=be7f6a24beb6d55befda604c66912d9e8fae35b6a94ca60c14ce1774a3656919&",
+      "import": false
+    },
+    {
+      "name": "EP9",
+      "image": "https://rongyok.com/images/poster/วาสนาพารัก-พากย์ไทย-2026-df6f97ca.webp",
+      "url": "https://cdn.discordapp.com/attachments/1587765368913535057/1587765420046159925/ep09.mp4?ex=6b38c447&is=6b3772c7&hm=066e4a4cacbbc4afa8a79ad3be21c7eb9d0714b0a1d947363b027dc4d4fa9dbe&",
+      "import": false
+    },
+    {
+      "name": "EP10",
+      "image": "https://rongyok.com/images/poster/วาสนาพารัก-พากย์ไทย-2026-df6f97ca.webp",
+      "url": "https://cdn.discordapp.com/attachments/1587765368913535057/1587765420960653383/ep10.mp4?ex=6b38c447&is=6b3772c7&hm=347a35619c9e1a3ee7dfe0566e27d8e4edc2f128554f74e85509165f11d64757&",
+      "import": false
+    },
+    {
+      "name": "EP11",
+      "image": "https://rongyok.com/images/poster/วาสนาพารัก-พากย์ไทย-2026-df6f97ca.webp",
+      "url": "https://cdn.discordapp.com/attachments/1587765368913535057/1587765471405539338/ep11.mp4?ex=6b38c453&is=6b3772d3&hm=0f777b3fc3962ad3cdf3a127c8cd7f3346e7ae968518f8763fb9c10ae64c68fe&",
+      "import": false
+    },
+    {
+      "name": "EP12",
+      "image": "https://rongyok.com/images/poster/วาสนาพารัก-พากย์ไทย-2026-df6f97ca.webp",
+      "url": "https://cdn.discordapp.com/attachments/1587765368913535057/1587765472340873299/ep12.mp4?ex=6b38c453&is=6b3772d3&hm=a488eadef3af1f505f5a23b3fe99bcb191d845bffe9d528e01afd2425fb2c746&",
+      "import": false
+    },
+    {
+      "name": "EP13",
+      "image": "https://rongyok.com/images/poster/วาสนาพารัก-พากย์ไทย-2026-df6f97ca.webp",
+      "url": "https://cdn.discordapp.com/attachments/1587765368913535057/1587765473104367708/ep13.mp4?ex=6b38c454&is=6b3772d4&hm=ce87bcb4cfb08faddc3a424647af9c0f9fa7c26a97a200efa7f57a10d7ec2ce0&",
+      "import": false
+    },
+    {
+      "name": "EP14",
+      "image": "https://rongyok.com/images/poster/วาสนาพารัก-พากย์ไทย-2026-df6f97ca.webp",
+      "url": "https://cdn.discordapp.com/attachments/1587765368913535057/1587765473884381245/ep14.mp4?ex=6b38c454&is=6b3772d4&hm=39ed42f372f869d698f249d930d7201f00751452e4583d8d2708f03ae8df3b63&",
+      "import": false
+    },
+    {
+      "name": "EP15",
+      "image": "https://rongyok.com/images/poster/วาสนาพารัก-พากย์ไทย-2026-df6f97ca.webp",
+      "url": "https://cdn.discordapp.com/attachments/1587765368913535057/1587765474639478794/ep15.mp4?ex=6b38c454&is=6b3772d4&hm=083a02c096e342b268e8725ed8ef0e730b756b7f48f60e7c9753a830668a4e7e&",
+      "import": false
+    },
+    {
+      "name": "EP16",
+      "image": "https://rongyok.com/images/poster/วาสนาพารัก-พากย์ไทย-2026-df6f97ca.webp",
+      "url": "https://cdn.discordapp.com/attachments/1587765368913535057/1587765475243204639/ep16.mp4?ex=6b38c454&is=6b3772d4&hm=7eeb902f870d6e68f1f0306be96f1ca5b9ec09c50a760c27114731dadd2e7ac6&",
+      "import": false
+    },
+    {
+      "name": "EP17",
+      "image": "https://rongyok.com/images/poster/วาสนาพารัก-พากย์ไทย-2026-df6f97ca.webp",
+      "url": "https://cdn.discordapp.com/attachments/1587765368913535057/1587765475994243195/ep17.mp4?ex=6b38c454&is=6b3772d4&hm=b2780e039cd4ac51b7be4f68d4d901f66c20e8fc8686d38ffae3544b827bb2ff&",
+      "import": false
+    },
+    {
+      "name": "EP18",
+      "image": "https://rongyok.com/images/poster/วาสนาพารัก-พากย์ไทย-2026-df6f97ca.webp",
+      "url": "https://cdn.discordapp.com/attachments/1587765368913535057/1587765476568600730/ep18.mp4?ex=6b38c454&is=6b3772d4&hm=8769e319a6581756481b5e54da0ac172d81fa72b1aa687371853e41cefdcc234&",
+      "import": false
+    },
+    {
+      "name": "EP19",
+      "image": "https://rongyok.com/images/poster/วาสนาพารัก-พากย์ไทย-2026-df6f97ca.webp",
+      "url": "https://cdn.discordapp.com/attachments/1587765368913535057/1587765477256732752/ep19.mp4?ex=6b38c455&is=6b3772d5&hm=302c1a03b53fa8296fc603b040bcacebfdb567bb5af424397f763fdf89a8fb4c&",
+      "import": false
+    },
+    {
+      "name": "EP20",
+      "image": "https://rongyok.com/images/poster/วาสนาพารัก-พากย์ไทย-2026-df6f97ca.webp",
+      "url": "https://cdn.discordapp.com/attachments/1587765368913535057/1587765477910782004/ep20.mp4?ex=6b38c455&is=6b3772d5&hm=0de8f22f57e132ab8474501568cbfe37a0a4d2bb8d09383e7755e0d718818085&",
+      "import": false
+    },
+    {
+      "name": "EP21",
+      "image": "https://rongyok.com/images/poster/วาสนาพารัก-พากย์ไทย-2026-df6f97ca.webp",
+      "url": "https://cdn.discordapp.com/attachments/1587765368913535057/1587765567631269888/ep21.mp4?ex=6b38c46a&is=6b3772ea&hm=53437681a7872c68dfe6ee6bbd3234c058517ddedd9e75b9c4a6bd3f527ee176&",
+      "import": false
+    },
+    {
+      "name": "EP22",
+      "image": "https://rongyok.com/images/poster/วาสนาพารัก-พากย์ไทย-2026-df6f97ca.webp",
+      "url": "https://cdn.discordapp.com/attachments/1587765368913535057/1587765568168272004/ep22.mp4?ex=6b38c46a&is=6b3772ea&hm=0c65acf6d9d5f0c4be1a6e85bdf88c41d13d048f12e3defb0046de4cfd6baad2&",
+      "import": false
+    },
+    {
+      "name": "EP23",
+      "image": "https://rongyok.com/images/poster/วาสนาพารัก-พากย์ไทย-2026-df6f97ca.webp",
+      "url": "https://cdn.discordapp.com/attachments/1587765368913535057/1587765568935690240/ep23.mp4?ex=6b38c46a&is=6b3772ea&hm=26a773c73fca61194899f2635e83c3a5a87a726b83b8a07a01e61a7bfe7ca83f&",
+      "import": false
+    },
+    {
+      "name": "EP24",
+      "image": "https://rongyok.com/images/poster/วาสนาพารัก-พากย์ไทย-2026-df6f97ca.webp",
+      "url": "https://cdn.discordapp.com/attachments/1587765368913535057/1587765569623425118/ep24.mp4?ex=6b38c46b&is=6b3772eb&hm=85057852d6d2a46fc88d512d04bc397a0e901e64f676796279b931dd0c2c064a&",
+      "import": false
+    },
+    {
+      "name": "EP25",
+      "image": "https://rongyok.com/images/poster/วาสนาพารัก-พากย์ไทย-2026-df6f97ca.webp",
+      "url": "https://cdn.discordapp.com/attachments/1587765368913535057/1587765570349178930/ep25.mp4?ex=6b38c46b&is=6b3772eb&hm=95051d755cc9919b33f2f2b0f5940cd13271082a9ecba7ae6245145e7b2628bb&",
+      "import": false
+    },
+    {
+      "name": "EP26",
+      "image": "https://rongyok.com/images/poster/วาสนาพารัก-พากย์ไทย-2026-df6f97ca.webp",
+      "url": "https://cdn.discordapp.com/attachments/1587765368913535057/1587765571066400921/ep26.mp4?ex=6b38c46b&is=6b3772eb&hm=afe489773891a44660a4d272fbb78a01b02f137c8f45ebf612374e024e69ba56&",
+      "import": false
+    },
+    {
+      "name": "EP27",
+      "image": "https://rongyok.com/images/poster/วาสนาพารัก-พากย์ไทย-2026-df6f97ca.webp",
+      "url": "https://cdn.discordapp.com/attachments/1587765368913535057/1587765571997663303/ep27.mp4?ex=6b38c46b&is=6b3772eb&hm=8569532dff8c0f2910a7d236cddb6a69b77a6aa0eaea2d7a3f57d50c7dfc0d39&",
+      "import": false
+    },
+    {
+      "name": "EP28",
+      "image": "https://rongyok.com/images/poster/วาสนาพารัก-พากย์ไทย-2026-df6f97ca.webp",
+      "url": "https://cdn.discordapp.com/attachments/1587765368913535057/1587765572815560796/ep28.mp4?ex=6b38c46b&is=6b3772eb&hm=cb6fb4d943e21d75fa6f6e96d99d1a25966adefa36b64d2ee9fe7464a4ff178b&",
+      "import": false
+    },
+    {
+      "name": "EP29",
+      "image": "https://rongyok.com/images/poster/วาสนาพารัก-พากย์ไทย-2026-df6f97ca.webp",
+      "url": "https://cdn.discordapp.com/attachments/1587765368913535057/1587765573629116536/ep29.mp4?ex=6b38c46c&is=6b3772ec&hm=48ec4797eff269259604a634c24f42fa8747e90b411256a91df11407750b8057&",
+      "import": false
+    },
+    {
+      "name": "EP30",
+      "image": "https://rongyok.com/images/poster/วาสนาพารัก-พากย์ไทย-2026-df6f97ca.webp",
+      "url": "https://cdn.discordapp.com/attachments/1587765368913535057/1587765574476243065/ep30.mp4?ex=6b38c46c&is=6b3772ec&hm=e21245de3121fa2fb6edfba7f35239da11fa96b3408b37ea366579abfb08c42c&",
+      "import": false
+    },
+    {
+      "name": "EP31",
+      "image": "https://rongyok.com/images/poster/วาสนาพารัก-พากย์ไทย-2026-df6f97ca.webp",
+      "url": "https://cdn.discordapp.com/attachments/1587765368913535057/1587765651286786048/ep31.mp4?ex=6b38c47e&is=6b3772fe&hm=a2fd96903ebaff656d3fadb8129afc4b2ba2c2bf6613621bd148bfd2e693dc28&",
+      "import": false
+    },
+    {
+      "name": "EP32",
+      "image": "https://rongyok.com/images/poster/วาสนาพารัก-พากย์ไทย-2026-df6f97ca.webp",
+      "url": "https://cdn.discordapp.com/attachments/1587765368913535057/1587765652200886382/ep32.mp4?ex=6b38c47e&is=6b3772fe&hm=9e80854a896d87456b2ca486679b2ba9ec8d82d9ac6eddd83e73098397694a75&",
+      "import": false
+    },
+    {
+      "name": "EP33",
+      "image": "https://rongyok.com/images/poster/วาสนาพารัก-พากย์ไทย-2026-df6f97ca.webp",
+      "url": "https://cdn.discordapp.com/attachments/1587765368913535057/1587765654436716648/ep33.mp4?ex=6b38c47f&is=6b3772ff&hm=90fb15938b4076409991e3bc7667c633538f8e53a4b6ed8253fdeb2557e64fb2&",
+      "import": false
+    },
+    {
+      "name": "EP34",
+      "image": "https://rongyok.com/images/poster/วาสนาพารัก-พากย์ไทย-2026-df6f97ca.webp",
+      "url": "https://cdn.discordapp.com/attachments/1587765368913535057/1587765655212400680/ep34.mp4?ex=6b38c47f&is=6b3772ff&hm=9109a8c363630bf223384b5c560805910a2885bac41cf4314e64fedc67350ffc&",
+      "import": false
+    },
+    {
+      "name": "EP35",
+      "image": "https://rongyok.com/images/poster/วาสนาพารัก-พากย์ไทย-2026-df6f97ca.webp",
+      "url": "https://cdn.discordapp.com/attachments/1587765368913535057/1587765655938007123/ep35.mp4?ex=6b38c47f&is=6b3772ff&hm=b97fd386157343dea15c790f6827ad767b0360bec34c614c36d6ee98c9700d3f&",
+      "import": false
+    },
+    {
+      "name": "EP36",
+      "image": "https://rongyok.com/images/poster/วาสนาพารัก-พากย์ไทย-2026-df6f97ca.webp",
+      "url": "https://cdn.discordapp.com/attachments/1587765368913535057/1587765656638722098/ep36.mp4?ex=6b38c47f&is=6b3772ff&hm=348c56c663dfa0b1f609165c279960002cadeec03ef6f6688028dd661f06fcef&",
+      "import": false
+    },
+    {
+      "name": "EP37",
+      "image": "https://rongyok.com/images/poster/วาสนาพารัก-พากย์ไทย-2026-df6f97ca.webp",
+      "url": "https://cdn.discordapp.com/attachments/1587765368913535057/1587765657590566913/ep37.mp4?ex=6b38c480&is=6b377300&hm=61bf0d3fb2e1d5bbd3d26814ac90c964841d7c7dff99bfadf54cb0d21c9b1ab1&",
+      "import": false
+    },
+    {
+      "name": "EP38",
+      "image": "https://rongyok.com/images/poster/วาสนาพารัก-พากย์ไทย-2026-df6f97ca.webp",
+      "url": "https://cdn.discordapp.com/attachments/1587765368913535057/1587765658475560990/ep38.mp4?ex=6b38c480&is=6b377300&hm=6f708d2a0e9be52a52dc0df4c95ff16ee63b5991951e59e44e74dda1a34c8d9b&",
+      "import": false
+    },
+    {
+      "name": "EP39",
+      "image": "https://rongyok.com/images/poster/วาสนาพารัก-พากย์ไทย-2026-df6f97ca.webp",
+      "url": "https://cdn.discordapp.com/attachments/1587765368913535057/1587765659218214912/ep39.mp4?ex=6b38c480&is=6b377300&hm=a3d35cca12fc5d7d4a72323ce5db8123a5c15e428ce59dd2feea42a18bdc2f89&",
+      "import": false
+    },
+    {
+      "name": "EP40",
+      "image": "https://rongyok.com/images/poster/วาสนาพารัก-พากย์ไทย-2026-df6f97ca.webp",
+      "url": "https://cdn.discordapp.com/attachments/1587765368913535057/1587765660035842170/ep40.mp4?ex=6b38c480&is=6b377300&hm=7131969c4a83172abf3f28bbe74892b34639f73aed70e7d63513d70e9d197b87&",
+      "import": false
+    },
+    {
+      "name": "EP41",
+      "image": "https://rongyok.com/images/poster/วาสนาพารัก-พากย์ไทย-2026-df6f97ca.webp",
+      "url": "https://cdn.discordapp.com/attachments/1587765368913535057/1587765741783097404/ep41.mp4?ex=6b38c494&is=6b377314&hm=37f3bfb48689a72dd59acb755e64262aaeb752c60c76924f5c0a913c860e042e&",
+      "import": false
+    },
+    {
+      "name": "EP42",
+      "image": "https://rongyok.com/images/poster/วาสนาพารัก-พากย์ไทย-2026-df6f97ca.webp",
+      "url": "https://cdn.discordapp.com/attachments/1587765368913535057/1587765742588133417/ep42.mp4?ex=6b38c494&is=6b377314&hm=e17e72b011beee1aebd797f0539343f44cfe117ca37ec214a8158bd6a05d45a4&",
+      "import": false
+    },
+    {
+      "name": "EP43",
+      "image": "https://rongyok.com/images/poster/วาสนาพารัก-พากย์ไทย-2026-df6f97ca.webp",
+      "url": "https://cdn.discordapp.com/attachments/1587765368913535057/1587765743347568761/ep43.mp4?ex=6b38c494&is=6b377314&hm=00c0647e2e26572ae4b7686b3f2ff792dd858098086fec4ceb71a5fe33bf2123&",
+      "import": false
+    },
+    {
+      "name": "EP44",
+      "image": "https://rongyok.com/images/poster/วาสนาพารัก-พากย์ไทย-2026-df6f97ca.webp",
+      "url": "https://cdn.discordapp.com/attachments/1587765368913535057/1587765744148684891/ep44.mp4?ex=6b38c494&is=6b377314&hm=19710de4c13c13301b57eae94562a052016bd21ed434417aef8ac713db79ca5b&",
+      "import": false
+    },
+    {
+      "name": "EP45",
+      "image": "https://rongyok.com/images/poster/วาสนาพารัก-พากย์ไทย-2026-df6f97ca.webp",
+      "url": "https://cdn.discordapp.com/attachments/1587765368913535057/1587765744915972157/ep45.mp4?ex=6b38c494&is=6b377314&hm=23d933bb9b6a7da6d83d5fd10a75960a37767f21da3c6ca942f9197d6ebae443&",
+      "import": false
+    },
+    {
+      "name": "EP46",
+      "image": "https://rongyok.com/images/poster/วาสนาพารัก-พากย์ไทย-2026-df6f97ca.webp",
+      "url": "https://cdn.discordapp.com/attachments/1587765368913535057/1587765745654436015/ep46.mp4?ex=6b38c495&is=6b377315&hm=e8559acf533a03f019c81f17cb0cf55bff93a47a2c7aefbdfbee83be5a78e1d7&",
+      "import": false
+    },
+    {
+      "name": "EP47",
+      "image": "https://rongyok.com/images/poster/วาสนาพารัก-พากย์ไทย-2026-df6f97ca.webp",
+      "url": "https://cdn.discordapp.com/attachments/1587765368913535057/1587765746451091526/ep47.mp4?ex=6b38c495&is=6b377315&hm=d735f89d0299a5bb12f9253d26668b44b7b8ad34de2e7f3e738370d25c02fc51&",
+      "import": false
+    },
+    {
+      "name": "EP48",
+      "image": "https://rongyok.com/images/poster/วาสนาพารัก-พากย์ไทย-2026-df6f97ca.webp",
+      "url": "https://cdn.discordapp.com/attachments/1587765368913535057/1587765747109593189/ep48.mp4?ex=6b38c495&is=6b377315&hm=aa7cf744f51ff68c72859b7c532d60ab2f994535b0efb0de5c4a0ef30232f8cc&",
+      "import": false
+    },
+    {
+      "name": "EP49",
+      "image": "https://rongyok.com/images/poster/วาสนาพารัก-พากย์ไทย-2026-df6f97ca.webp",
+      "url": "https://cdn.discordapp.com/attachments/1587765368913535057/1587765747726422118/ep49.mp4?ex=6b38c495&is=6b377315&hm=5826e55e5e849b09eab212c5017310a0de30834fb780e7189bc82bc654197a43&",
+      "import": false
+    },
+    {
+      "name": "EP50",
+      "image": "https://rongyok.com/images/poster/วาสนาพารัก-พากย์ไทย-2026-df6f97ca.webp",
+      "url": "https://cdn.discordapp.com/attachments/1587765368913535057/1587765748393185391/ep50.mp4?ex=6b38c495&is=6b377315&hm=f2c2f7fcf47d31d1dee2ea33dd3e25eeb174237670ccd3c5361efb9ff32057da&",
+      "import": false
+    },
+    {
+      "name": "EP51",
+      "image": "https://rongyok.com/images/poster/วาสนาพารัก-พากย์ไทย-2026-df6f97ca.webp",
+      "url": "https://cdn.discordapp.com/attachments/1587765368913535057/1587765838470062121/ep51.mp4?ex=6b38c4ab&is=6b37732b&hm=7606a48c8ed55bff23dc448b96cfe65a03ffb3e8da2807ed1f8184207fa45551&",
+      "import": false
+    },
+    {
+      "name": "EP52",
+      "image": "https://rongyok.com/images/poster/วาสนาพารัก-พากย์ไทย-2026-df6f97ca.webp",
+      "url": "https://cdn.discordapp.com/attachments/1587765368913535057/1587765839199862866/ep52.mp4?ex=6b38c4ab&is=6b37732b&hm=32ba483a0a8bdc9f91dbec1cc94f5724a1da24679f42dc14aeb89956dfaf0ede&",
+      "import": false
+    },
+    {
+      "name": "EP53",
+      "image": "https://rongyok.com/images/poster/วาสนาพารัก-พากย์ไทย-2026-df6f97ca.webp",
+      "url": "https://cdn.discordapp.com/attachments/1587765368913535057/1587765839942131792/ep53.mp4?ex=6b38c4ab&is=6b37732b&hm=ea3e667bff814d46d065024293280964026a04be821351089fd26dd369250ee5&",
+      "import": false
+    },
+    {
+      "name": "EP54",
+      "image": "https://rongyok.com/images/poster/วาสนาพารัก-พากย์ไทย-2026-df6f97ca.webp",
+      "url": "https://cdn.discordapp.com/attachments/1587765368913535057/1587765840705753149/ep54.mp4?ex=6b38c4ab&is=6b37732b&hm=3c4f1bf3a5330ade59ced1cbaaa740bbfacff67529ea5807d52df2709923651c&",
+      "import": false
+    },
+    {
+      "name": "EP55",
+      "image": "https://rongyok.com/images/poster/วาสนาพารัก-พากย์ไทย-2026-df6f97ca.webp",
+      "url": "https://cdn.discordapp.com/attachments/1587765368913535057/1587765841439752222/ep55.mp4?ex=6b38c4ab&is=6b37732b&hm=b27fa76594398724e04769731fdfb4323ff35f846d266b8bd7a94a0a305e4a09&",
+      "import": false
+    },
+    {
+      "name": "EP56",
+      "image": "https://rongyok.com/images/poster/วาสนาพารัก-พากย์ไทย-2026-df6f97ca.webp",
+      "url": "https://cdn.discordapp.com/attachments/1587765368913535057/1587765842253455435/ep56.mp4?ex=6b38c4ac&is=6b37732c&hm=d0c0b8253f9a3ffc3f87986a5f85d5d94a4923d7d8fdff4552705c25afe6cb0a&",
+      "import": false
+    },
+    {
+      "name": "EP57",
+      "image": "https://rongyok.com/images/poster/วาสนาพารัก-พากย์ไทย-2026-df6f97ca.webp",
+      "url": "https://cdn.discordapp.com/attachments/1587765368913535057/1587765842995839047/ep57.mp4?ex=6b38c4ac&is=6b37732c&hm=49074442ce31010fc6ee5cbd9202ba6f82c197dbd8502307c774cad6d9c7199f&",
+      "import": false
+    },
+    {
+      "name": "EP58",
+      "image": "https://rongyok.com/images/poster/วาสนาพารัก-พากย์ไทย-2026-df6f97ca.webp",
+      "url": "https://cdn.discordapp.com/attachments/1587765368913535057/1587765843700486144/ep58.mp4?ex=6b38c4ac&is=6b37732c&hm=bcfb9c699e9bc06988c615b798e60c0ea9fbcd9c90cdc152e895946933704f03&",
+      "import": false
+    },
+    {
+      "name": "EP59",
+      "image": "https://rongyok.com/images/poster/วาสนาพารัก-พากย์ไทย-2026-df6f97ca.webp",
+      "url": "https://cdn.discordapp.com/attachments/1587765368913535057/1587765844388085861/ep59.mp4?ex=6b38c4ac&is=6b37732c&hm=6edb24074b3c296d0f43d68d211e4b96b84e5c8c151c0a615baca231f6241fcc&",
+      "import": false
+    },
+    {
+      "name": "EP60",
+      "image": "https://rongyok.com/images/poster/วาสนาพารัก-พากย์ไทย-2026-df6f97ca.webp",
+      "url": "https://cdn.discordapp.com/attachments/1587765368913535057/1587765845134811237/ep60.mp4?ex=6b38c4ac&is=6b37732c&hm=7884bdd9b8a68e40073d122058034de8eae1a0b765f5d8fb1b775d201e327d73&",
+      "import": false
+    },
+    {
+      "name": "EP61",
+      "image": "https://rongyok.com/images/poster/วาสนาพารัก-พากย์ไทย-2026-df6f97ca.webp",
+      "url": "https://cdn.discordapp.com/attachments/1587765368913535057/1587765913602625536/ep61.mp4?ex=6b38c4bd&is=6b37733d&hm=1079433363ebb61d7218b6a0b2475b9c8f8736fa9580bbee443e72813b4d2d58&",
+      "import": false
+    },
+    {
+      "name": "EP62",
+      "image": "https://rongyok.com/images/poster/วาสนาพารัก-พากย์ไทย-2026-df6f97ca.webp",
+      "url": "https://cdn.discordapp.com/attachments/1587765368913535057/1587765914286166167/ep62.mp4?ex=6b38c4bd&is=6b37733d&hm=d167724193eca3cbe0e9b9717f7bbd529ea7cda7d52c8c0d608a3c5433954497&",
+      "import": false
+    },
+    {
+      "name": "EP63",
+      "image": "https://rongyok.com/images/poster/วาสนาพารัก-พากย์ไทย-2026-df6f97ca.webp",
+      "url": "https://cdn.discordapp.com/attachments/1587765368913535057/1587765914919772171/ep63.mp4?ex=6b38c4bd&is=6b37733d&hm=ee0361092462db9cc18dcf3f49a06024fe2325f75bc0405e413f5f24b7a95517&",
+      "import": false
+    },
+    {
+      "name": "EP64",
+      "image": "https://rongyok.com/images/poster/วาสนาพารัก-พากย์ไทย-2026-df6f97ca.webp",
+      "url": "https://cdn.discordapp.com/attachments/1587765368913535057/1587765915548782644/ep64.mp4?ex=6b38c4bd&is=6b37733d&hm=366bea8a1bd6ae0de3050c16551e3af87c1cbee474637fbfee0f9f4d79493e63&",
+      "import": false
+    },
+    {
+      "name": "EP65",
+      "image": "https://rongyok.com/images/poster/วาสนาพารัก-พากย์ไทย-2026-df6f97ca.webp",
+      "url": "https://cdn.discordapp.com/attachments/1587765368913535057/1587765916551086161/ep65.mp4?ex=6b38c4bd&is=6b37733d&hm=54c7d6f3a32c9c69796fd442605dffd72f0f499f0bf668fe33695cb02b8914ad&",
+      "import": false
+    },
+    {
+      "name": "EP66",
+      "image": "https://rongyok.com/images/poster/วาสนาพารัก-พากย์ไทย-2026-df6f97ca.webp",
+      "url": "https://cdn.discordapp.com/attachments/1587765368913535057/1587765917474099360/ep66.mp4?ex=6b38c4bd&is=6b37733d&hm=bd9cb5b908d8af2ca9d18242938b14849726b972803acbad35ee09ca0cadbbb3&",
+      "import": false
+    },
+    {
+      "name": "EP67",
+      "image": "https://rongyok.com/images/poster/วาสนาพารัก-พากย์ไทย-2026-df6f97ca.webp",
+      "url": "https://cdn.discordapp.com/attachments/1587765368913535057/1587765918178746500/ep67.mp4?ex=6b38c4be&is=6b37733e&hm=a59a98921ef0f8ce3222520ffb199a90916f3aed0a4ea465853b6598cd4862df&",
+      "import": false
+    },
+    {
+      "name": "EP68",
+      "image": "https://rongyok.com/images/poster/วาสนาพารัก-พากย์ไทย-2026-df6f97ca.webp",
+      "url": "https://cdn.discordapp.com/attachments/1587765368913535057/1587765919071998085/ep68.mp4?ex=6b38c4be&is=6b37733e&hm=e381d67f183b1aa01dcbcec2eb40ca907c768bb381e23d6df31bafa678033d1f&",
+      "import": false
+    },
+    {
+      "name": "EP69",
+      "image": "https://rongyok.com/images/poster/วาสนาพารัก-พากย์ไทย-2026-df6f97ca.webp",
+      "url": "https://cdn.discordapp.com/attachments/1587765368913535057/1587765919747407882/ep69.mp4?ex=6b38c4be&is=6b37733e&hm=01184406d81dd0752736f4f21749c7a7434e5274e01a8ce5d2fb6fda107cd0c0&",
+      "import": false
+    },
+    {
+      "name": "EP70",
+      "image": "https://rongyok.com/images/poster/วาสนาพารัก-พากย์ไทย-2026-df6f97ca.webp",
+      "url": "https://cdn.discordapp.com/attachments/1587765368913535057/1587765920476962866/ep70.mp4?ex=6b38c4be&is=6b37733e&hm=7f480aaa06c7654ec882aaf2b101d354a28d70873edfd9ce08e4eb1baf3b440f&",
+      "import": false
+    },
+    {
+      "name": "EP71",
+      "image": "https://rongyok.com/images/poster/วาสนาพารัก-พากย์ไทย-2026-df6f97ca.webp",
+      "url": "https://cdn.discordapp.com/attachments/1587765368913535057/1587765984117391551/ep71.mp4?ex=6b38c4cd&is=6b37734d&hm=3ce6b554e5c3f5713aeee7159431be43536c966e518fde2c8715e451a3b25763&",
+      "import": false
+    },
+    {
+      "name": "EP72",
+      "image": "https://rongyok.com/images/poster/วาสนาพารัก-พากย์ไทย-2026-df6f97ca.webp",
+      "url": "https://cdn.discordapp.com/attachments/1587765368913535057/1587765984838557777/ep72.mp4?ex=6b38c4ce&is=6b37734e&hm=3ab84af8d0001f79b891e815d17a8f6527ef819a32830a38f1adc1eece721d51&",
+      "import": false
+    },
+    {
+      "name": "EP73",
+      "image": "https://rongyok.com/images/poster/วาสนาพารัก-พากย์ไทย-2026-df6f97ca.webp",
+      "url": "https://cdn.discordapp.com/attachments/1587765368913535057/1587765985773883482/ep73.mp4?ex=6b38c4ce&is=6b37734e&hm=ed709dcc3216bca7abef16689887f9fe49b2414260b2e76fcaad6744f391dd7d&",
+      "import": false
+    },
+    {
+      "name": "EP74",
+      "image": "https://rongyok.com/images/poster/วาสนาพารัก-พากย์ไทย-2026-df6f97ca.webp",
+      "url": "https://cdn.discordapp.com/attachments/1587765368913535057/1587765986445230223/ep74.mp4?ex=6b38c4ce&is=6b37734e&hm=5ec1119e416a304427c300ad0c4c8f6a8f563f903a17a8fdfa33f350b589962c&",
+      "import": false
+    },
+    {
+      "name": "EP75",
+      "image": "https://rongyok.com/images/poster/วาสนาพารัก-พากย์ไทย-2026-df6f97ca.webp",
+      "url": "https://cdn.discordapp.com/attachments/1587765368913535057/1587765987267186719/ep75.mp4?ex=6b38c4ce&is=6b37734e&hm=57a9edafc9a555067c47e4fcae6310b033c97e1d2cab8b06a181f2182e39b508&",
+      "import": false
+    },
+    {
+      "name": "EP76",
+      "image": "https://rongyok.com/images/poster/วาสนาพารัก-พากย์ไทย-2026-df6f97ca.webp",
+      "url": "https://cdn.discordapp.com/attachments/1587765368913535057/1587765988013645996/ep76.mp4?ex=6b38c4ce&is=6b37734e&hm=655cdf4d27c6d99bd6d7d5ddbea89274c7c28aec411c88e7d22e2ee49b642520&",
+      "import": false
+    },
+    {
+      "name": "EP77",
+      "image": "https://rongyok.com/images/poster/วาสนาพารัก-พากย์ไทย-2026-df6f97ca.webp",
+      "url": "https://cdn.discordapp.com/attachments/1587765368913535057/1587765988718542870/ep77.mp4?ex=6b38c4ce&is=6b37734e&hm=acfbd9b119ed554760f3a640574df151a49db1c546d539048a688dcf63a50656&",
+      "import": false
+    },
+    {
+      "name": "EP78",
+      "image": "https://rongyok.com/images/poster/วาสนาพารัก-พากย์ไทย-2026-df6f97ca.webp",
+      "url": "https://cdn.discordapp.com/attachments/1587765368913535057/1587765989565538385/ep78.mp4?ex=6b38c4cf&is=6b37734f&hm=6fa32eef8a04cc5c1d5907b8e3c31cf0ce3542198118fa09704dd9f77d71cda4&",
+      "import": false
+    },
+    {
+      "name": "EP79",
+      "image": "https://rongyok.com/images/poster/วาสนาพารัก-พากย์ไทย-2026-df6f97ca.webp",
+      "url": "https://cdn.discordapp.com/attachments/1587765368913535057/1587765990639407104/ep79.mp4?ex=6b38c4cf&is=6b37734f&hm=aa3a7403b679286cd73a589a33e24105a421c76ca728b55362b63e013f17b5c0&",
+      "import": false
+    },
+    {
+      "name": "EP80",
+      "image": "https://rongyok.com/images/poster/วาสนาพารัก-พากย์ไทย-2026-df6f97ca.webp",
+      "url": "https://cdn.discordapp.com/attachments/1587765368913535057/1587765991436320828/ep80.mp4?ex=6b38c4cf&is=6b37734f&hm=06c312a98154d933cc96dc928930d5a49c9d2415e05c6b9c4201431e320f1bc0&",
+      "import": false
+    },
+    {
+      "name": "EP81",
+      "image": "https://rongyok.com/images/poster/วาสนาพารัก-พากย์ไทย-2026-df6f97ca.webp",
+      "url": "https://cdn.discordapp.com/attachments/1587765368913535057/1587766050626469898/ep81.mp4?ex=6b38c4dd&is=6b37735d&hm=c0251d2f953179b036ab126968cc2cf815c8315587ab0497c092bf16aa82b8ac&",
+      "import": false
+    },
+    {
+      "name": "EP82",
+      "image": "https://rongyok.com/images/poster/วาสนาพารัก-พากย์ไทย-2026-df6f97ca.webp",
+      "url": "https://cdn.discordapp.com/attachments/1587765368913535057/1587766051284717588/ep82.mp4?ex=6b38c4dd&is=6b37735d&hm=a019047575d0149c504ff39f5e428fabd5e3ad46339ce25d2fbbabce5196ccd1&",
+      "import": false
+    },
+    {
+      "name": "EP83",
+      "image": "https://rongyok.com/images/poster/วาสนาพารัก-พากย์ไทย-2026-df6f97ca.webp",
+      "url": "https://cdn.discordapp.com/attachments/1587765368913535057/1587766052048212041/ep83.mp4?ex=6b38c4de&is=6b37735e&hm=c63c7eb51eb99b3c9681964d5c2880e996dafa8f25ab489230ccc199c6561038&",
+      "import": false
+    },
+    {
+      "name": "EP84",
+      "image": "https://rongyok.com/images/poster/วาสนาพารัก-พากย์ไทย-2026-df6f97ca.webp",
+      "url": "https://cdn.discordapp.com/attachments/1587765368913535057/1587766052887203954/ep84.mp4?ex=6b38c4de&is=6b37735e&hm=fabdc3cefdfc126333432520122a49093b36cb112978f7a0d5ce8d9cd34ee05d&",
+      "import": false
+    },
+    {
+      "name": "EP85",
+      "image": "https://rongyok.com/images/poster/วาสนาพารัก-พากย์ไทย-2026-df6f97ca.webp",
+      "url": "https://cdn.discordapp.com/attachments/1587765368913535057/1587766054568992899/ep85.mp4?ex=6b38c4de&is=6b37735e&hm=db6ecc309cd83bcf12f7d15becc74403efb29981159a051249f0808b75e5af5d&",
+      "import": false
+    },
+    {
+      "name": "EP86",
+      "image": "https://rongyok.com/images/poster/วาสนาพารัก-พากย์ไทย-2026-df6f97ca.webp",
+      "url": "https://cdn.discordapp.com/attachments/1587765368913535057/1587766055516897290/ep86.mp4?ex=6b38c4de&is=6b37735e&hm=63ce0f9d71067f661913f5df664f959e2f89f4c7c16f6dd9b94ad6b8b6c244b1&",
+      "import": false
+    },
+    {
+      "name": "EP87",
+      "image": "https://rongyok.com/images/poster/วาสนาพารัก-พากย์ไทย-2026-df6f97ca.webp",
+      "url": "https://cdn.discordapp.com/attachments/1587765368913535057/1587766056137531463/ep87.mp4?ex=6b38c4df&is=6b37735f&hm=46de225acbabb12c03e73cdefd55b26847bf0f3ffbb2b5f3cb0c8b79f06bd3d2&",
+      "import": false
+    },
+    {
+      "name": "EP88",
+      "image": "https://rongyok.com/images/poster/วาสนาพารัก-พากย์ไทย-2026-df6f97ca.webp",
+      "url": "https://cdn.discordapp.com/attachments/1587765368913535057/1587766056917798912/ep88.mp4?ex=6b38c4df&is=6b37735f&hm=7ecabe9529a1072c8dab06bb3085ef240f5193c2ef0b043f7287147de843d70c&",
+      "import": false
+    },
+    {
+      "name": "EP89",
+      "image": "https://rongyok.com/images/poster/วาสนาพารัก-พากย์ไทย-2026-df6f97ca.webp",
+      "url": "https://cdn.discordapp.com/attachments/1587765368913535057/1587766057962307686/ep89.mp4?ex=6b38c4df&is=6b37735f&hm=0770fff74fdd466334849e83c6e81ba2346f696acff66b60e5e1f6a370348c13&",
+      "import": false
+    },
+    {
+      "name": "EP90",
+      "image": "https://rongyok.com/images/poster/วาสนาพารัก-พากย์ไทย-2026-df6f97ca.webp",
+      "url": "https://cdn.discordapp.com/attachments/1587765368913535057/1587766058675347540/ep90.mp4?ex=6b38c4df&is=6b37735f&hm=46ab4f6da41e0730179a1f5b64bc3f5133e65ddc20c2f1d2dcf6890dc54cb395&",
+      "import": false
+    },
+    {
+      "name": "EP91",
+      "image": "https://rongyok.com/images/poster/วาสนาพารัก-พากย์ไทย-2026-df6f97ca.webp",
+      "url": "https://cdn.discordapp.com/attachments/1587765368913535057/1587766123816816775/ep91.mp4?ex=6b38c4ef&is=6b37736f&hm=d9ac611ad311ec48b0422e12e824337a5dcdee77122292879d8031fa2ce710df&",
+      "import": false
+    },
+    {
+      "name": "EP92",
+      "image": "https://rongyok.com/images/poster/วาสนาพารัก-พากย์ไทย-2026-df6f97ca.webp",
+      "url": "https://cdn.discordapp.com/attachments/1587765368913535057/1587766124613869689/ep92.mp4?ex=6b38c4ef&is=6b37736f&hm=14ff0ea72f6d44684aaa539c22f6595837e3d7167cbf84cfbfc7e35af165f036&",
+      "import": false
+    },
+    {
+      "name": "EP93",
+      "image": "https://rongyok.com/images/poster/วาสนาพารัก-พากย์ไทย-2026-df6f97ca.webp",
+      "url": "https://cdn.discordapp.com/attachments/1587765368913535057/1587766125675151370/ep93.mp4?ex=6b38c4ef&is=6b37736f&hm=08d6689709ad99dcf127cd2e08f610791e6b30e11ce9cb0da1a19b0868b88a6d&",
+      "import": false
+    },
+    {
+      "name": "EP94",
+      "image": "https://rongyok.com/images/poster/วาสนาพารัก-พากย์ไทย-2026-df6f97ca.webp",
+      "url": "https://cdn.discordapp.com/attachments/1587765368913535057/1587766126652162098/ep94.mp4?ex=6b38c4ef&is=6b37736f&hm=4377305cac017c46eae71e0649539e85717f2f87101895b745b64ff6a58bab43&",
+      "import": false
+    },
+    {
+      "name": "EP95",
+      "image": "https://rongyok.com/images/poster/วาสนาพารัก-พากย์ไทย-2026-df6f97ca.webp",
+      "url": "https://cdn.discordapp.com/attachments/1587765368913535057/1587766127331770399/ep95.mp4?ex=6b38c4f0&is=6b377370&hm=4770fbc387eb24f2693ecc016121eeb3a2ed2bd6250940df4444bdf76baca28c&",
+      "import": false
+    },
+    {
+      "name": "EP96",
+      "image": "https://rongyok.com/images/poster/วาสนาพารัก-พากย์ไทย-2026-df6f97ca.webp",
+      "url": "https://cdn.discordapp.com/attachments/1587765368913535057/1587766128388612299/ep96.mp4?ex=6b38c4f0&is=6b377370&hm=603a63cd0577ac0b69654c49dbad43d1e87c10c0ddabd2a05b548322277eb0ee&",
+      "import": false
+    },
+    {
+      "name": "EP97",
+      "image": "https://rongyok.com/images/poster/วาสนาพารัก-พากย์ไทย-2026-df6f97ca.webp",
+      "url": "https://cdn.discordapp.com/attachments/1587765368913535057/1587766129231790182/ep97.mp4?ex=6b38c4f0&is=6b377370&hm=b9ff8a4afc529e7334374e07b580291a7c3dedc31b8fcf4892bcb18a70d340e3&",
+      "import": false
+    },
+    {
+      "name": "EP98",
+      "image": "https://rongyok.com/images/poster/วาสนาพารัก-พากย์ไทย-2026-df6f97ca.webp",
+      "url": "https://cdn.discordapp.com/attachments/1587765368913535057/1587766130037227672/ep98.mp4?ex=6b38c4f0&is=6b377370&hm=a14b97b3cff9db5cf59ae1bd035260c0ee8670612abbe427e897cbbf53d5814d&",
+      "import": false
+    },
+    {
+      "name": "EP99",
+      "image": "https://rongyok.com/images/poster/วาสนาพารัก-พากย์ไทย-2026-df6f97ca.webp",
+      "url": "https://cdn.discordapp.com/attachments/1587765368913535057/1587766130984882256/ep99.mp4?ex=6b38c4f0&is=6b377370&hm=3a75e0f76db952d0198d31580aaf782ec21d982feaa03b70e03b83e39c0c598b&",
+      "import": false
+    },
+    {
+      "name": "EP100",
+      "image": "https://rongyok.com/images/poster/วาสนาพารัก-พากย์ไทย-2026-df6f97ca.webp",
+      "url": "https://cdn.discordapp.com/attachments/1587765368913535057/1587766131865813103/ep100.mp4?ex=6b38c4f1&is=6b377371&hm=f1ab163eff27004f7eaeabc339fdcea4ffdab66f2a19ee7c38af899922384632&",
+      "import": false
+    },
+    {
+      "name": "EP101",
+      "image": "https://rongyok.com/images/poster/วาสนาพารัก-พากย์ไทย-2026-df6f97ca.webp",
+      "url": "https://cdn.discordapp.com/attachments/1587765368913535057/1587766206587469884/ep101.mp4?ex=6b38c502&is=6b377382&hm=a22da3c9ff2373124c5e1e57570bb33a27b5bc44df48f8f5b587e6a4d8e1c247&",
+      "import": false
+    },
+    {
+      "name": "EP102",
+      "image": "https://rongyok.com/images/poster/วาสนาพารัก-พากย์ไทย-2026-df6f97ca.webp",
+      "url": "https://cdn.discordapp.com/attachments/1587765368913535057/1587766207593848924/ep102.mp4?ex=6b38c503&is=6b377383&hm=92e37310185077628905ae33d0b339121d2692910c6339b17fe9722c0cb6b813&",
+      "import": false
+    },
+    {
+      "name": "EP103",
+      "image": "https://rongyok.com/images/poster/วาสนาพารัก-พากย์ไทย-2026-df6f97ca.webp",
+      "url": "https://cdn.discordapp.com/attachments/1587765368913535057/1587766208856592404/ep103.mp4?ex=6b38c503&is=6b377383&hm=79947b420653e392190a0118c2ca93cd9e8af8729303cdeaa5ec1f6cf322aaf5&",
+      "import": false
+    },
+    {
+      "name": "EP104",
+      "image": "https://rongyok.com/images/poster/วาสนาพารัก-พากย์ไทย-2026-df6f97ca.webp",
+      "url": "https://cdn.discordapp.com/attachments/1587765368913535057/1587766209867415563/ep104.mp4?ex=6b38c503&is=6b377383&hm=781799139ed9d5af9676be60a9dffc1d4fe0a624b771d4c066a2208695632769&",
+      "import": false
+    },
+    {
+      "name": "EP105",
+      "image": "https://rongyok.com/images/poster/วาสนาพารัก-พากย์ไทย-2026-df6f97ca.webp",
+      "url": "https://cdn.discordapp.com/attachments/1587765368913535057/1587766210764869742/ep105.mp4?ex=6b38c503&is=6b377383&hm=f310ca704ee605122b73ee3942c58a27beb0ddcc58fbfd3d9875a69d0f98e138&",
+      "import": false
+    },
+    {
+      "name": "EP106",
+      "image": "https://rongyok.com/images/poster/วาสนาพารัก-พากย์ไทย-2026-df6f97ca.webp",
+      "url": "https://cdn.discordapp.com/attachments/1587765368913535057/1587766211666513995/ep106.mp4?ex=6b38c504&is=6b377384&hm=c4a9c866cecf0b776b89a539dfdc55c2dd67d472b7a544b8539ce917cbd87b47&",
+      "import": false
+    },
+    {
+      "name": "EP107",
+      "image": "https://rongyok.com/images/poster/วาสนาพารัก-พากย์ไทย-2026-df6f97ca.webp",
+      "url": "https://cdn.discordapp.com/attachments/1587765368913535057/1587766212480204880/ep107.mp4?ex=6b38c504&is=6b377384&hm=21326d82c3902226731d1fbb8f0017493220ae396859386106f05ea716b9512b&",
+      "import": false
+    },
+    {
+      "name": "EP108",
+      "image": "https://rongyok.com/images/poster/วาสนาพารัก-พากย์ไทย-2026-df6f97ca.webp",
+      "url": "https://cdn.discordapp.com/attachments/1587765368913535057/1587766213193498695/ep108.mp4?ex=6b38c504&is=6b377384&hm=b1f6c5ffa0d4992f3f55db6951eb423c9d0bb482d90bbc45da01e05f356b76fb&",
+      "import": false
+    },
+    {
+      "name": "EP109",
+      "image": "https://rongyok.com/images/poster/วาสนาพารัก-พากย์ไทย-2026-df6f97ca.webp",
+      "url": "https://cdn.discordapp.com/attachments/1587765368913535057/1587766214049009874/ep109.mp4?ex=6b38c504&is=6b377384&hm=13c6e98cc6b9027ea73dde7fce9371369028aaf2dd447dab036bdd233d695003&",
+      "import": false
+    },
+    {
+      "name": "EP110",
+      "image": "https://rongyok.com/images/poster/วาสนาพารัก-พากย์ไทย-2026-df6f97ca.webp",
+      "url": "https://cdn.discordapp.com/attachments/1587765368913535057/1587766214837669971/ep110.mp4?ex=6b38c504&is=6b377384&hm=b6271411de22edf7b0b533fa6fcd78b668b48b9a8619a73b3410c85f7a94da6e&",
+      "import": false
+    },
+    {
+      "name": "EP111",
+      "image": "https://rongyok.com/images/poster/วาสนาพารัก-พากย์ไทย-2026-df6f97ca.webp",
+      "url": "https://cdn.discordapp.com/attachments/1587765368913535057/1587766266704298036/ep111.mp4?ex=6b38c511&is=6b377391&hm=35e47263a8b616818bd00fe7841554ed457d00309a356117e831e66d3c979bc1&",
+      "import": false
+    },
+    {
+      "name": "EP112",
+      "image": "https://rongyok.com/images/poster/วาสนาพารัก-พากย์ไทย-2026-df6f97ca.webp",
+      "url": "https://cdn.discordapp.com/attachments/1587765368913535057/1587766267756941363/ep112.mp4?ex=6b38c511&is=6b377391&hm=2afa06f2fa254134301671e3ce6c3d6041de3e83a4d8d75403fd9f533047739b&",
+      "import": false
+    },
+    {
+      "name": "EP113",
+      "image": "https://rongyok.com/images/poster/วาสนาพารัก-พากย์ไทย-2026-df6f97ca.webp",
+      "url": "https://cdn.discordapp.com/attachments/1587765368913535057/1587766270215061668/ep113.mp4?ex=6b38c512&is=6b377392&hm=6eb56b4998becef483834aa466c4f7152dfd501dba6feafb8ca80e3a8e8478f8&",
+      "import": false
+    },
+    {
+      "name": "EP114",
+      "image": "https://rongyok.com/images/poster/วาสนาพารัก-พากย์ไทย-2026-df6f97ca.webp",
+      "url": "https://cdn.discordapp.com/attachments/1587765368913535057/1587766271271772200/ep114.mp4?ex=6b38c512&is=6b377392&hm=02136afed6afc7a074d0aad3186826636a0a7a4965d0cb3ac2c89800a091079f&",
+      "import": false
+    },
+    {
+      "name": "EP115",
+      "image": "https://rongyok.com/images/poster/วาสนาพารัก-พากย์ไทย-2026-df6f97ca.webp",
+      "url": "https://cdn.discordapp.com/attachments/1587765368913535057/1587766271964094545/ep115.mp4?ex=6b38c512&is=6b377392&hm=c5b8f313c79134cdf83cea152fa9b780169f66f1992b2d89b57fb324a51fb6a5&",
+      "import": false
+    },
+    {
+      "name": "EP116",
+      "image": "https://rongyok.com/images/poster/วาสนาพารัก-พากย์ไทย-2026-df6f97ca.webp",
+      "url": "https://cdn.discordapp.com/attachments/1587765368913535057/1587766272844636221/ep116.mp4?ex=6b38c512&is=6b377392&hm=51ec5103bb3c3b98075ccd7f9220d5c4c4466484bb8e6e35862cc329e8817c63&",
+      "import": false
+    },
+    {
+      "name": "EP117",
+      "image": "https://rongyok.com/images/poster/วาสนาพารัก-พากย์ไทย-2026-df6f97ca.webp",
+      "url": "https://cdn.discordapp.com/attachments/1587765368913535057/1587766273646002177/ep117.mp4?ex=6b38c512&is=6b377392&hm=441461bd935e10ee4cb16a5274dd01fbf897158bca6d7ea5e3919c66fc65fce4&",
+      "import": false
+    },
+    {
+      "name": "EP118",
+      "image": "https://rongyok.com/images/poster/วาสนาพารัก-พากย์ไทย-2026-df6f97ca.webp",
+      "url": "https://cdn.discordapp.com/attachments/1587765368913535057/1587766274476482693/ep118.mp4?ex=6b38c513&is=6b377393&hm=713bcb50ea55edf7bab5f3d04b406d79869827e413e1c11041614bf5e289f5bd&",
+      "import": false
+    },
+    {
+      "name": "EP119",
+      "image": "https://rongyok.com/images/poster/วาสนาพารัก-พากย์ไทย-2026-df6f97ca.webp",
+      "url": "https://cdn.discordapp.com/attachments/1587765368913535057/1587766275206287441/ep119.mp4?ex=6b38c513&is=6b377393&hm=9ea21345291ec1b55854b17bafd0b07facd21f42c7b47dcf51a514d71a3bb715&",
+      "import": false
+    },
+    {
+      "name": "EP120",
+      "image": "https://rongyok.com/images/poster/วาสนาพารัก-พากย์ไทย-2026-df6f97ca.webp",
+      "url": "https://cdn.discordapp.com/attachments/1587765368913535057/1587766276179361923/ep120.mp4?ex=6b38c513&is=6b377393&hm=1470940704772a2cfaf0438d1e12cd135006f4c0cc4d84f9b8aadfcd3880be6d&",
+      "import": false
+    },
+    {
+      "name": "EP121",
+      "image": "https://rongyok.com/images/poster/วาสนาพารัก-พากย์ไทย-2026-df6f97ca.webp",
+      "url": "https://cdn.discordapp.com/attachments/1587765368913535057/1587766357171240961/ep121.mp4?ex=6b38c526&is=6b3773a6&hm=80e3d66020641815c51d522dd5455cf64b1da90f6fedbd285eb6e7a8a124c985&",
+      "import": false
+    },
+    {
+      "name": "EP122",
+      "image": "https://rongyok.com/images/poster/วาสนาพารัก-พากย์ไทย-2026-df6f97ca.webp",
+      "url": "https://cdn.discordapp.com/attachments/1587765368913535057/1587766357833818132/ep122.mp4?ex=6b38c526&is=6b3773a6&hm=ab8e78ec6b36cd66f3082976d13f3bb98bc75fa9ce8de8e34cc8dd412be4ff22&",
+      "import": false
+    },
+    {
+      "name": "EP123",
+      "image": "https://rongyok.com/images/poster/วาสนาพารัก-พากย์ไทย-2026-df6f97ca.webp",
+      "url": "https://cdn.discordapp.com/attachments/1587765368913535057/1587766358551298129/ep123.mp4?ex=6b38c527&is=6b3773a7&hm=24aabaa4ce6a071d600bde7c4a7c8aef5ad3ca3cb89feaad953f3cc2254d1c35&",
+      "import": false
+    },
+    {
+      "name": "EP124",
+      "image": "https://rongyok.com/images/poster/วาสนาพารัก-พากย์ไทย-2026-df6f97ca.webp",
+      "url": "https://cdn.discordapp.com/attachments/1587765368913535057/1587766359352152148/ep124.mp4?ex=6b38c527&is=6b3773a7&hm=fc01013bc294ce51c3329565897818269688134b6d1213e8661e4c1fe3a0e2af&",
+      "import": false
+    },
+    {
+      "name": "EP125",
+      "image": "https://rongyok.com/images/poster/วาสนาพารัก-พากย์ไทย-2026-df6f97ca.webp",
+      "url": "https://cdn.discordapp.com/attachments/1587765368913535057/1587766360124162068/ep125.mp4?ex=6b38c527&is=6b3773a7&hm=89343e64652e6bfe6dfeb667bfd58d2903e896c455d4ec68ff4a018634cb78f3&",
+      "import": false
+    },
+    {
+      "name": "EP126",
+      "image": "https://rongyok.com/images/poster/วาสนาพารัก-พากย์ไทย-2026-df6f97ca.webp",
+      "url": "https://cdn.discordapp.com/attachments/1587765368913535057/1587766360950444072/ep126.mp4?ex=6b38c527&is=6b3773a7&hm=c0432427d214cfe8151545174fbdadd0ea4f3030969a140ae8ca1cd71b0720a5&",
+      "import": false
+    },
+    {
+      "name": "EP127",
+      "image": "https://rongyok.com/images/poster/วาสนาพารัก-พากย์ไทย-2026-df6f97ca.webp",
+      "url": "https://cdn.discordapp.com/attachments/1587765368913535057/1587766361642238076/ep127.mp4?ex=6b38c527&is=6b3773a7&hm=1ad94c9cea2a84a57d03560479d529d55453fbc9e05bdc06a064edde0f843d34&",
+      "import": false
+    },
+    {
+      "name": "EP128",
+      "image": "https://rongyok.com/images/poster/วาสนาพารัก-พากย์ไทย-2026-df6f97ca.webp",
+      "url": "https://cdn.discordapp.com/attachments/1587765368913535057/1587766362212802570/ep128.mp4?ex=6b38c528&is=6b3773a8&hm=c7f21390f9eb482bd0ab7d63ab7f9e727918f40dd99ac3b3e79339c097ddcfd4&",
+      "import": false
+    },
+    {
+      "name": "EP129",
+      "image": "https://rongyok.com/images/poster/วาสนาพารัก-พากย์ไทย-2026-df6f97ca.webp",
+      "url": "https://cdn.discordapp.com/attachments/1587765368913535057/1587766362972102666/ep129.mp4?ex=6b38c528&is=6b3773a8&hm=731fbcc6a2d349f86926408d8085164548f12601918b917df16da9a1de59d021&",
+      "import": false
+    },
+    {
+      "name": "EP130",
+      "image": "https://rongyok.com/images/poster/วาสนาพารัก-พากย์ไทย-2026-df6f97ca.webp",
+      "url": "https://cdn.discordapp.com/attachments/1587765368913535057/1587766363890384956/ep130.mp4?ex=6b38c528&is=6b3773a8&hm=74f2e8e4312c3bba72e24d580332fa475b67d6a96d2775b356cb8ac5b5a11343&",
+      "import": false
+    },
+    {
+      "name": "EP131",
+      "image": "https://rongyok.com/images/poster/วาสนาพารัก-พากย์ไทย-2026-df6f97ca.webp",
+      "url": "https://cdn.discordapp.com/attachments/1587765368913535057/1587766450356224050/ep131.mp4?ex=6b38c53d&is=6b3773bd&hm=37f5067c9b4e8149420c3a5e55950c06dedc83457db949a22d187b6e3b00e70a&",
+      "import": false
+    },
+    {
+      "name": "EP132",
+      "image": "https://rongyok.com/images/poster/วาสนาพารัก-พากย์ไทย-2026-df6f97ca.webp",
+      "url": "https://cdn.discordapp.com/attachments/1587765368913535057/1587766451207536681/ep132.mp4?ex=6b38c53d&is=6b3773bd&hm=ed18fecdfdf23ef9abadda0b2c7593b563d6d415b269f56c0dbdc0c47c7241c0&",
+      "import": false
+    },
+    {
+      "name": "EP133",
+      "image": "https://rongyok.com/images/poster/วาสนาพารัก-พากย์ไทย-2026-df6f97ca.webp",
+      "url": "https://cdn.discordapp.com/attachments/1587765368913535057/1587766451937480784/ep133.mp4?ex=6b38c53d&is=6b3773bd&hm=0074f4620b06af3e64ccc788fb6fa42f40991545868c9e4e36293f180fd0e904&",
+      "import": false
+    },
+    {
+      "name": "EP134",
+      "image": "https://rongyok.com/images/poster/วาสนาพารัก-พากย์ไทย-2026-df6f97ca.webp",
+      "url": "https://cdn.discordapp.com/attachments/1587765368913535057/1587766452654444704/ep134.mp4?ex=6b38c53d&is=6b3773bd&hm=5050c7947263debe1d250f70a5977f816d27c6d6084b7e85af3e42cc6110a521&",
+      "import": false
+    },
+    {
+      "name": "EP135",
+      "image": "https://rongyok.com/images/poster/วาสนาพารัก-พากย์ไทย-2026-df6f97ca.webp",
+      "url": "https://cdn.discordapp.com/attachments/1587765368913535057/1587766453506023585/ep135.mp4?ex=6b38c53d&is=6b3773bd&hm=05ccfbf319126cbe0f85cfb491ff0170c5700ae887daa8778b442c1b375ff162&",
+      "import": false
+    },
+    {
+      "name": "EP136",
+      "image": "https://rongyok.com/images/poster/วาสนาพารัก-พากย์ไทย-2026-df6f97ca.webp",
+      "url": "https://cdn.discordapp.com/attachments/1587765368913535057/1587766454089158748/ep136.mp4?ex=6b38c53d&is=6b3773bd&hm=f64baffec02a0f135226a064f133a5b457e7f8f12c4838306a0ebb3549e26a2b&",
+      "import": false
+    },
+    {
+      "name": "EP137",
+      "image": "https://rongyok.com/images/poster/วาสนาพารัก-พากย์ไทย-2026-df6f97ca.webp",
+      "url": "https://cdn.discordapp.com/attachments/1587765368913535057/1587766455070621707/ep137.mp4?ex=6b38c53e&is=6b3773be&hm=fdde4e2dd43ffc4744a90728391de8775b30fb52883d46912cb47f4ee60b868d&",
+      "import": false
+    },
+    {
+      "name": "EP138",
+      "image": "https://rongyok.com/images/poster/วาสนาพารัก-พากย์ไทย-2026-df6f97ca.webp",
+      "url": "https://cdn.discordapp.com/attachments/1587765368913535057/1587766456097964183/ep138.mp4?ex=6b38c53e&is=6b3773be&hm=0d65361784221fcbb1c6c3f5ff9dd22a56d6d6c198f7e05964c7012cc252bbdf&",
+      "import": false
+    },
+    {
+      "name": "EP139",
+      "image": "https://rongyok.com/images/poster/วาสนาพารัก-พากย์ไทย-2026-df6f97ca.webp",
+      "url": "https://cdn.discordapp.com/attachments/1587765368913535057/1587766456991490058/ep139.mp4?ex=6b38c53e&is=6b3773be&hm=cdd89a0e4d72e7b0c6834264f5c1702ba31404a941d6c7146d974ff8338f4e90&",
+      "import": false
+    },
+    {
+      "name": "EP140",
+      "image": "https://rongyok.com/images/poster/วาสนาพารัก-พากย์ไทย-2026-df6f97ca.webp",
+      "url": "https://cdn.discordapp.com/attachments/1587765368913535057/1587766457620631675/ep140.mp4?ex=6b38c53e&is=6b3773be&hm=df205bf5588c13fb5525b886b9b0b9a024cb5987e5a012f692b6b984b718a2b9&",
+      "import": false
+    },
+    {
+      "name": "EP141",
+      "image": "https://rongyok.com/images/poster/วาสนาพารัก-พากย์ไทย-2026-df6f97ca.webp",
+      "url": "https://cdn.discordapp.com/attachments/1587765368913535057/1587766516068384919/ep141.mp4?ex=6b38c54c&is=6b3773cc&hm=ca8fbb18cdecc5977551c6d39907d2214780ab9e0e8220e682ed753f43db7adf&",
+      "import": false
+    },
+    {
+      "name": "EP142",
+      "image": "https://rongyok.com/images/poster/วาสนาพารัก-พากย์ไทย-2026-df6f97ca.webp",
+      "url": "https://cdn.discordapp.com/attachments/1587765368913535057/1587766516932288523/ep142.mp4?ex=6b38c54c&is=6b3773cc&hm=2b43707507cd96521a9540c73f5c6ed0cb25b339bed61fe89e28423d4bff20c0&",
+      "import": false
+    },
+    {
+      "name": "EP143",
+      "image": "https://rongyok.com/images/poster/วาสนาพารัก-พากย์ไทย-2026-df6f97ca.webp",
+      "url": "https://cdn.discordapp.com/attachments/1587765368913535057/1587766517683200063/ep143.mp4?ex=6b38c54d&is=6b3773cd&hm=5a5504afa4ed9c37f99705054decfa3ee9c0dd65d4867165458b906c15625a06&",
+      "import": false
+    },
+    {
+      "name": "EP144",
+      "image": "https://rongyok.com/images/poster/วาสนาพารัก-พากย์ไทย-2026-df6f97ca.webp",
+      "url": "https://cdn.discordapp.com/attachments/1587765368913535057/1587766518362673294/ep144.mp4?ex=6b38c54d&is=6b3773cd&hm=8b145808cb74456b573034ddb666b28bcea779bbf385cb3b56880ee5f1e77f7d&",
+      "import": false
+    },
+    {
+      "name": "EP145",
+      "image": "https://rongyok.com/images/poster/วาสนาพารัก-พากย์ไทย-2026-df6f97ca.webp",
+      "url": "https://cdn.discordapp.com/attachments/1587765368913535057/1587766519117381684/ep145.mp4?ex=6b38c54d&is=6b3773cd&hm=1f83bb05f875f982710f0473ecb282aaa17e0fe150e92dab820dce35cbdec06d&",
+      "import": false
+    },
+    {
+      "name": "EP146",
+      "image": "https://rongyok.com/images/poster/วาสนาพารัก-พากย์ไทย-2026-df6f97ca.webp",
+      "url": "https://cdn.discordapp.com/attachments/1587765368913535057/1587766519906181182/ep146.mp4?ex=6b38c54d&is=6b3773cd&hm=82a323d24fa6225c9d6155818813456bb5fca2ca9a113a47f645095aa4ca17c1&",
+      "import": false
+    }
+  ]
+}
