@@ -9,7 +9,8 @@ const UA = 'Mozilla/5.0 (Linux; Android 13; SM-S918B) AppleWebKit/537.36 (KHTML,
 
 const OUTPUT_FILE = path.join(__dirname, 'shortseries.m3u');
 const LAST_RUN_FILE = path.join(__dirname, '.last_run_shortseries');
-const MAX_PAGES = 5;
+const MAX_SERIES = 50; // ✅ ดึงแค่ 50 เรื่อง
+const MAX_PAGES = 10;  // เผื่อหน้าไว้พอสำหรับ 50 เรื่อง
 
 // ===== Cookie Jar =====
 let cookieJar = '';
@@ -154,34 +155,37 @@ async function fetchStream(slug, ep) {
 
 // ===== Main =====
 async function main() {
-  console.log('เริ่มดึงข้อมูล Shortseries (RongYok)...');
+  console.log('เริ่มดึงข้อมูล Shortseries (RongYok) แบบจำกัด 50 เรื่อง...');
 
   const CATS = ['/category/all/', '/category/thai/', '/category/sub/', '/category/new/', '/category/popular/'];
   const allSeries = [];
   const seenSlugs = new Set();
 
   for (const cat of CATS) {
+    if (allSeries.length >= MAX_SERIES) break;
     console.log(`\n=== หมวด: ${cat} ===`);
     for (let page = 1; page <= MAX_PAGES; page++) {
+      if (allSeries.length >= MAX_SERIES) break;
       console.log(`  หน้า ${page}...`);
       const { metas, hasNext } = await fetchCatalogPage(cat, page);
       for (const m of metas) {
-        if (!seenSlugs.has(m.slug)) {
-          seenSlugs.add(m.slug);
-          allSeries.push({ ...m, category: cat });
-        }
+        if (seenSlugs.has(m.slug)) continue;
+        seenSlugs.add(m.slug);
+        allSeries.push({ ...m, category: cat });
+        if (allSeries.length >= MAX_SERIES) break;
       }
       if (!hasNext) break;
     }
   }
 
-  console.log(`\nพบซีรีส์ทั้งหมด ${allSeries.length} เรื่อง`);
+  const limited = allSeries.slice(0, MAX_SERIES);
+  console.log(`\nพบซีรีส์ทั้งหมด ${limited.length} เรื่อง (จำกัด ${MAX_SERIES})`);
 
   const lines = ['#EXTM3U'];
   let streamCount = 0;
 
-  for (let i = 0; i < allSeries.length; i++) {
-    const s = allSeries[i];
+  for (let i = 0; i < limited.length; i++) {
+    const s = limited[i];
     const meta = await fetchMeta(s.slug);
     if (!meta || !meta.episodes.length) {
       console.log(`ข้าม: ${s.name} (ไม่พบตอน)`);
@@ -207,7 +211,7 @@ async function main() {
   fs.writeFileSync(OUTPUT_FILE, lines.join('\n') + '\n', 'utf8');
   fs.writeFileSync(LAST_RUN_FILE, currentWeek, 'utf8');
 
-  console.log(`\nบันทึก ${streamCount} ตอนลง ${OUTPUT_FILE}`);
+  console.log(`\nบันทึก ${streamCount} ตอนจาก ${limited.length} เรื่อง ลง ${OUTPUT_FILE}`);
   console.log(`บันทึกสัปดาห์ที่รัน: ${currentWeek}`);
 }
 
