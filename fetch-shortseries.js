@@ -8,11 +8,7 @@ const BASE_URL = 'https://rongyok.com';
 const UA = 'Mozilla/5.0 (Linux; Android 13; SM-S918B) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Mobile Safari/537.36';
 
 const OUTPUT_M3U = path.join(__dirname, 'shortseries.m3u');
-const OUTPUT_W3U = path.join(__dirname, 'shortseries.w3u');
-const SERIES_DIR = path.join(__dirname, 'shortseries'); // โฟลเดอร์เก็บ JSON ต่อเรื่อง
 const LAST_RUN_FILE = path.join(__dirname, '.last_run_shortseries');
-const RAW_BASE = 'https://raw.githubusercontent.com/Thep36572/Shortseries/refs/heads/main';
-
 const MAX_SERIES = 50;
 const MAX_PAGES = 10;
 
@@ -86,6 +82,149 @@ async function fetchJson(url, referer) {
     console.log('[fetchJson err]', url, e.message);
     return null;
   }
+}
+
+// ===== Catalog =====
+async function fetchCatalogPage(cat, page) {
+  const url = page > 1 ? BASE_URL + cat + 'page/' + page + '/' : BASE_URL + cat;
+  const html = await fetchHtml(url);
+  const $ = cheerio.load(html);
+  const metas = [];
+  const seen = new Set();
+
+  $('.movie-card').each((_, el) => {
+    const $el = $(el);
+    const a = $el.find('a[href^="/series/"]').first();
+    const href = a.attr('href');
+    if (!href) return;
+    const slug = href.split('/').filter(Boolean).pop();
+    if (!slug || seen.has(slug)) return;
+    seen.add(slug);
+
+    const imgTag = $el.find('img').first();
+    let poster = imgTag.attr('src') || '';
+    if (poster.startsWith('/')) poster = BASE_URL + poster;
+
+    const name = $el.find('.movie-tag').text().trim() || imgTag.attr('alt') || slug;
+    const langText = $el.find('.lang-badge').text().trim();
+    let lang = '';
+    if (langText.includes('พากย์')) lang = 'dub';
+    else if (langText.includes('ซับ')) lang = 'sub';
+
+    metas.push({ slug, name, poster, lang });
+  });
+
+  const hasNext = $('nav.cat-pager a[rel="next"]').length > 0;
+  return { metas, hasNext };
+}
+
+// ===== Meta =====
+async function fetchMeta(slug) {
+  const html = await fetchHtml(BASE_URL + '/watch/?series_id=' + slug);
+  const m = html.match(/const\s+seriesData\s*=\s*(\{[\s\S]*?\});/);
+  if (!m) return null;
+  let seriesData;
+  try { seriesData = JSON.parse(m[1]); } catch { return null; }
+
+  let displayTitle = seriesData.title || slug;
+  if (displayTitle.toLowerCase().endsWith('th')) displayTitle = displayTitle.slice(0, -2).trim() + ' พากย์ไทย';
+  else if (displayTitle.toLowerCase().endsWith('sub')) displayTitle = displayTitle.slice(0, -3).trim() + ' ซับไทย';
+
+  const episodes = (seriesData.episodes || []).map(ep => ({
+    ep: String(ep.episode_number),
+    id: String(ep.id),
+    title: 'EP' + ep.episode_number
+  }));
+
+  let poster = seriesData.poster_url || seriesData.jpg_url || '';
+  if (poster && !poster.startsWith('http')) poster = BASE_URL + '/' + poster.replace(/^\/+/, '');
+
+  return { slug, name: displayTitle, poster, total: episodes.length, episodes };
+}
+
+// ===== Stream =====
+async function fetchStream(slug, ep) {
+  const pageUrl = BASE_URL + '/watch/?series_id=' + slug + '&ep=' + ep;
+  const url = BASE_URL + '/watch/playseries.php?series_id=' + encodeURIComponent(slug) + '&ep=' + encodeURIComponent(ep);
+  const data = await fetchJson(url, pageUrl);
+  if (data && data.ok && data.video_url) {
+    return { url: data.video_url, referer: pageUrl };
+  }
+  return null;
+}
+
+// ===== Main =====
+async function main() {
+  console.log('เริ่มดึงข้อมูล Shortseries (RongYok) แบบจำกัด 50 เรื่อง...');
+
+  const CATS = ['/category/all/', '/category/thai/', '/category/sub/', '/category/new/', '/category/popular/'];
+  const allSeries = [];
+  const seenSlugs = new Set();
+
+  for (const cat of CATS) {
+    if (allSeries.length >= MAX_SERIES) break;
+    console.log(`\n=== หมวด: ${cat} ===`);
+    for (let page = 1; page <= MAX_PAGES; page++) {
+      if (allSeries.length >= MAX_SERIES) break;
+      console.log(`  หน้า ${page}...`);
+      const { metas, hasNext } = await fetchCatalogPage(cat, page);
+      for (const m of metas) {
+        if (seenSlugs.has(m.slug)) continue;
+        seenSlugs.add(m.slug);
+        allSeries.push({ ...m, category: cat });
+        if (allSeries.length >= MAX_SERIES) break;
+      }
+      if (!hasNext) break;
+    }
+  }
+
+  const limited = allSeries.slice(0, MAX_SERIES);
+  console.log(`\nพบซีรีส์ทั้งหมด ${limited.length} เรื่อง (จำกัด ${MAX_SERIES})`);
+
+  const m3uLines = ['#EXTM3U'];
+  let streamCount = 0;
+
+  for (let i = 0; i < limited.length; i++) {
+    const s = limited[i];
+    const meta = await fetchMeta(s.slug);
+    if (!meta || !meta.episodes.length) {
+      console.log(`ข้าม: ${s.name} (ไม่พบตอน)`);
+      continue;
+    }
+
+    console.log(`ดึง ${s.name} (${meta.total} ตอน)...`);
+
+    for (const ep of meta.episodes) {
+      const stream = await fetchStream(s.slug, ep.ep);
+      if (stream) {
+        // รูปแบบเดียวกับตัวอย่าง series.m3u
+        m3uLines.push(`#EXTINF:-1 tvg-logo="${meta.poster}" group-title="${meta.name}",${ep.title}`);
+        m3uLines.push(`#EXTVLCOPT:http-referer=${BASE_URL}/`);
+        m3uLines.push(stream.url);
+        m3uLines.push(''); // เว้นบรรทัดระหว่างเรื่อง/ตอน
+        streamCount++;
+      } else {
+        console.log(`  ข้าม ${ep.title} (ไม่พบวิดีโอ)`);
+      }
+      await new Promise(r => setTimeout(r, 200));
+    }
+  }
+
+  // ===== เขียน M3U =====
+  fs.writeFileSync(OUTPUT_M3U, m3uLines.join('\n') + '\n', 'utf8');
+
+  // ===== บันทึกวันที่รัน =====
+  fs.writeFileSync(LAST_RUN_FILE, currentWeek, 'utf8');
+
+  console.log(`\nบันทึก ${streamCount} ตอนจาก ${limited.length} เรื่อง`);
+  console.log(`- M3U: ${OUTPUT_M3U}`);
+  console.log(`บันทึกสัปดาห์ที่รัน: ${currentWeek}`);
+}
+
+main().catch(err => {
+  console.error('เกิดข้อผิดพลาด:', err);
+  process.exit(1);
+});
 }
 
 // ===== Catalog =====
