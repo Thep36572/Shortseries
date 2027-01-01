@@ -8,9 +8,6 @@ on:
     paths:
       - 'fetch-shortseries.js'
       - '.github/workflows/fetch-shortseries.yml'
-    paths-ignore:
-      - 'shortseries.m3u'
-      - '.last_run_shortseries'
 
 jobs:
   fetch:
