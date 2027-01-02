@@ -8,9 +8,10 @@ const BASE_URL = 'https://rongyok.com';
 const UA = 'Mozilla/5.0 (Linux; Android 13; SM-S918B) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Mobile Safari/537.36';
 
 const OUTPUT_M3U = path.join(__dirname, 'shortseries.m3u');
-const LAST_RUN_FILE = path.join(__dirname, '.last_run_shortseries');
-const MAX_SERIES = 50;
-const MAX_PAGES = 10;
+const SEEN_FILE = path.join(__dirname, '.seen_slugs_shortseries.json');
+const FIRST_RUN_COUNT = 100;
+const MAX_PAGES_FIRST = 10;
+const MAX_PAGES_NEXT = 1;
 
 // ===== Cookie Jar =====
 let cookieJar = '';
@@ -28,22 +29,13 @@ function saveCookies(setCookie) {
   cookieJar = Array.from(map.entries()).map(([k, v]) => `${k}=${v}`).join('; ');
 }
 
-// ===== กันรันซ้ำสัปดาห์ละ 1 ครั้ง =====
-function getWeekKey(date = new Date()) {
-  const d = new Date(Date.UTC(date.getUTCFullYear(), date.getUTCMonth(), date.getUTCDate()));
-  const dayNum = d.getUTCDay() || 7;
-  d.setUTCDate(d.getUTCDate() + 4 - dayNum);
-  const yearStart = new Date(Date.UTC(d.getUTCFullYear(), 0, 1));
-  const weekNo = Math.ceil((((d - yearStart) / 86400000) + 1) / 7);
-  return `${d.getUTCFullYear()}-W${String(weekNo).padStart(2, '0')}`;
+// ===== State: seen slugs =====
+function loadSeen() {
+  try { return JSON.parse(fs.readFileSync(SEEN_FILE, 'utf8')); }
+  catch { return []; }
 }
-const currentWeek = getWeekKey();
-if (process.env.FORCE_RUN !== 'true' && fs.existsSync(LAST_RUN_FILE)) {
-  const lastRun = fs.readFileSync(LAST_RUN_FILE, 'utf8').trim();
-  if (lastRun === currentWeek) {
-    console.log(`ข้ามการรัน: สัปดาห์นี้ (${currentWeek}) รันไปแล้ว`);
-    process.exit(0);
-  }
+function saveSeen(list) {
+  fs.writeFileSync(SEEN_FILE, JSON.stringify(list, null, 2), 'utf8');
 }
 
 // ===== HTTP =====
@@ -106,12 +98,7 @@ async function fetchCatalogPage(cat, page) {
     if (poster.startsWith('/')) poster = BASE_URL + poster;
 
     const name = $el.find('.movie-tag').text().trim() || imgTag.attr('alt') || slug;
-    const langText = $el.find('.lang-badge').text().trim();
-    let lang = '';
-    if (langText.includes('พากย์')) lang = 'dub';
-    else if (langText.includes('ซับ')) lang = 'sub';
-
-    metas.push({ slug, name, poster, lang });
+    metas.push({ slug, url: href, name, poster });
   });
 
   const hasNext = $('nav.cat-pager a[rel="next"]').length > 0;
@@ -155,70 +142,72 @@ async function fetchStream(slug, ep) {
 
 // ===== Main =====
 async function main() {
-  console.log('เริ่มดึงข้อมูล Shortseries (RongYok) แบบจำกัด 50 เรื่อง...');
+  const seen = loadSeen();
+  const isFirstRun = seen.length === 0 && !fs.existsSync(OUTPUT_M3U);
+  const limit = isFirstRun ? FIRST_RUN_COUNT : Infinity;
+  const maxPages = isFirstRun ? MAX_PAGES_FIRST : MAX_PAGES_NEXT;
+
+  console.log(`=== ${isFirstRun ? 'ครั้งแรก (ดึง ' + FIRST_RUN_COUNT + ' เรื่อง)' : 'ครั้งต่อไป (ดึงหน้าแรก + merge)'} ===`);
 
   const CATS = ['/category/all/', '/category/thai/', '/category/sub/', '/category/new/', '/category/popular/'];
-  const allSeries = [];
-  const seenSlugs = new Set();
+  const newSeries = [];
+  const seenSet = new Set(seen);
 
   for (const cat of CATS) {
-    if (allSeries.length >= MAX_SERIES) break;
-    console.log(`\n=== หมวด: ${cat} ===`);
-    for (let page = 1; page <= MAX_PAGES; page++) {
-      if (allSeries.length >= MAX_SERIES) break;
-      console.log(`  หน้า ${page}...`);
+    if (isFirstRun && newSeries.length >= limit) break;
+    for (let page = 1; page <= maxPages; page++) {
       const { metas, hasNext } = await fetchCatalogPage(cat, page);
       for (const m of metas) {
-        if (seenSlugs.has(m.slug)) continue;
-        seenSlugs.add(m.slug);
-        allSeries.push({ ...m, category: cat });
-        if (allSeries.length >= MAX_SERIES) break;
+        if (seenSet.has(m.slug)) continue;
+        seenSet.add(m.slug);
+        newSeries.push({ ...m, category: cat });
+        if (isFirstRun && newSeries.length >= limit) break;
       }
+      if (isFirstRun && newSeries.length >= limit) break;
       if (!hasNext) break;
     }
   }
 
-  const limited = allSeries.slice(0, MAX_SERIES);
-  console.log(`\nพบซีรีส์ทั้งหมด ${limited.length} เรื่อง (จำกัด ${MAX_SERIES})`);
+  console.log(`พบซีรีส์ใหม่ ${newSeries.length} เรื่อง`);
 
-  const m3uLines = ['#EXTM3U'];
-  let streamCount = 0;
+  const newLines = [];
+  let ok = 0;
 
-  for (let i = 0; i < limited.length; i++) {
-    const s = limited[i];
+  for (let i = 0; i < newSeries.length; i++) {
+    const s = newSeries[i];
+    console.log(`[${i + 1}/${newSeries.length}] ${s.name}`);
     const meta = await fetchMeta(s.slug);
     if (!meta || !meta.episodes.length) {
-      console.log(`ข้าม: ${s.name} (ไม่พบตอน)`);
+      console.log(`  ข้าม: ไม่พบตอน`);
       continue;
     }
-
-    console.log(`ดึง ${s.name} (${meta.total} ตอน)...`);
 
     for (const ep of meta.episodes) {
       const stream = await fetchStream(s.slug, ep.ep);
       if (stream) {
-        // รูปแบบเดียวกับตัวอย่าง series.m3u
-        m3uLines.push(`#EXTINF:-1 tvg-logo="${meta.poster}" group-title="${meta.name}",${ep.title}`);
-        m3uLines.push(`#EXTVLCOPT:http-referer=${BASE_URL}/`);
-        m3uLines.push(stream.url);
-        m3uLines.push('');
-        streamCount++;
-      } else {
-        console.log(`  ข้าม ${ep.title} (ไม่พบวิดีโอ)`);
+        newLines.push(`#EXTINF:-1 tvg-logo="${meta.poster}" group-title="${meta.name}",${ep.title}`);
+        newLines.push(`#EXTVLCOPT:http-referer=${BASE_URL}/`);
+        newLines.push(stream.url);
+        newLines.push('');
+        ok++;
       }
       await new Promise(r => setTimeout(r, 200));
     }
   }
 
-  // ===== เขียน M3U =====
-  fs.writeFileSync(OUTPUT_M3U, m3uLines.join('\n') + '\n', 'utf8');
+  let oldLines = [];
+  if (fs.existsSync(OUTPUT_M3U)) {
+    const old = fs.readFileSync(OUTPUT_M3U, 'utf8').trim().split('\n');
+    oldLines = old.filter(l => l !== '#EXTM3U');
+  }
 
-  // ===== บันทึกวันที่รัน =====
-  fs.writeFileSync(LAST_RUN_FILE, currentWeek, 'utf8');
+  const merged = ['#EXTM3U', ...oldLines, ...newLines];
+  fs.writeFileSync(OUTPUT_M3U, merged.join('\n') + '\n', 'utf8');
+  saveSeen(Array.from(seenSet));
 
-  console.log(`\nบันทึก ${streamCount} ตอนจาก ${limited.length} เรื่อง`);
+  console.log(`\n✅ merge สำเร็จ: เพิ่ม ${ok} ตอนใหม่`);
   console.log(`- M3U: ${OUTPUT_M3U}`);
-  console.log(`บันทึกสัปดาห์ที่รัน: ${currentWeek}`);
+  console.log(`- seen: ${SEEN_FILE} (${seenSet.size} slug)`);
 }
 
 main().catch(err => {
